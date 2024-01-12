@@ -1,0 +1,21 @@
+### Would you like to install Sniffnet on macOS?
+
+You can easily do that by following the next steps:
+
+1. download a macOS-compatible version of the application, available from the [official website](https://sniffnet.net/download/) or [GitHub releases](https://github.com/GyulyVGC/sniffnet/releases)
+
+2. open the downloaded file, and drag Sniffnet icon into the `Applications` folder
+<p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/99aad572-4ab6-49e6-b18e-40e8f4e7aaf2"/></p>
+
+3. open your `Applications` folder, right click on Sniffnet and select `Open`, allowing your macOS to execute it
+
+4. in case the application doesn't launch, open `Settings` -> `Security & Privacy` and click the `Open Anyway` button
+<p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/889d29d0-8ff5-42c3-82b8-1a63df2455c8"/></p>
+
+5. insert your admin password to allow Sniffnet monitor the activity of your network card
+<p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/1c8e4c76-3031-4596-92ec-09586b60d5f6"/></p>
+
+6. and... you are finally ready to comfortably monitor your Internet traffic with Sniffnet! 🕵️‍♂️
+
+
+ 
