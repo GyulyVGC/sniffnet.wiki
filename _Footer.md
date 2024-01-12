@@ -1,6 +1,4 @@
-**Sniffnet**
-
-An application to comfortably monitor your Internet traffic 🕵️‍♂️
+Application to comfortably monitor your Internet traffic 🕵️‍♂️
 
 <hr>
 
