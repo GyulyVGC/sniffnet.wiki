@@ -1,6 +1,6 @@
-* [Home 🏠](https://github.com/GyulyVGC/sniffnet/wiki) 
+### [Home 🏠](https://github.com/GyulyVGC/sniffnet/wiki) 
 
 ***
 
 ### Getting started
-* [Install on macOS](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-macOS)
+[Install on macOS](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-macOS)
