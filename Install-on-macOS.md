@@ -1,4 +1,4 @@
-### Would you like to install Sniffnet on macOS?
+**_Would you like to install Sniffnet on macOS?_**
 
 You can easily do that by following the next steps:
 
