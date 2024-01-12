@@ -10,7 +10,7 @@ You can easily do that by following the next steps:
 3. open your `Applications` folder, right click on Sniffnet and select `Open`, allowing your macOS to execute it
 
 4. in case the application doesn't launch, open `Settings` -> `Security & Privacy` and click the `Open Anyway` button
-<p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/889d29d0-8ff5-42c3-82b8-1a63df2455c8"/></p>
+<p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/0b9dbac2-2385-4604-894e-47d5c13e6376"/></p>
 
 5. insert your admin password to allow Sniffnet monitor the activity of your network card
 <p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/1c8e4c76-3031-4596-92ec-09586b60d5f6"/></p>
