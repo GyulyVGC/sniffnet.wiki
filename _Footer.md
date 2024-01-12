@@ -1,4 +1,4 @@
-Application to comfortably monitor your Internet traffic 🕵️‍♂️
+Sniffnet: an application to comfortably monitor your Internet traffic 🕵️‍♂️
 
 <b>
   <a href="https://sniffnet.net">Website</a> |
