@@ -2,5 +2,5 @@
 
 ***
 
-Getting started
+### Getting started
 * [Install on macOS](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-macOS)
