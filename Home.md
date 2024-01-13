@@ -4,7 +4,7 @@
 > ### 🚧 This space is under maintenance and will be used to host a user manual of the application
 > The completion of the wiki is expected to be coincident with the release of Sniffnet v1.3.0
 
-<p><img alt="" src="https://github.com/GyulyVGC/sniffnet/blob/main/resources/repository/hr.png?raw=true" width="100%"/></p>
+***
 
 **Welcome to the Sniffnet wiki!**
 
@@ -19,7 +19,7 @@ the constant addition of new features is leading to a considerable **evolution o
 introducing the need for users to have a **reference manual**. <br>
 The Sniffnet wiki wants to address this concern.
 
-<p><img alt="" src="https://github.com/GyulyVGC/sniffnet/blob/main/resources/repository/hr.png?raw=true" width="100%"/></p>
+***
 
 The wiki was built with the aim of **helping everyone to use Sniffnet during the entirety of its life-cycle**: from installation, to basic usage, to more advanced functionalities.
 
@@ -34,3 +34,8 @@ For your convenience, the wiki is divided into **different sections**, each one 
 - [**_Advanced features_**](https://github.com/GyulyVGC/sniffnet/wiki/Advanced-features): it provides additional hints needed to completely master all the application functionalities
 
 - [**_FAQ_**](https://github.com/GyulyVGC/sniffnet/wiki/FAQ): last section of the wiki, it contains frequently asked questions about all kind of topics regarding Sniffnet
+
+***
+
+> [!NOTE]
+> _If you are interested in a more-in-depth dissertation, you can also check out the [thesis about Sniffnet](https://github.com/GyulyVGC/sniffnet/blob/main/resources/thesis.pdf), which is an all-encompassing document covering implementation and development details of the application (up to version 1.2)._
