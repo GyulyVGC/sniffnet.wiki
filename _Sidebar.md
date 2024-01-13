@@ -1,6 +1,6 @@
 <img alt="" src="https://github.com/GyulyVGC/sniffnet/blob/main/resources/repository/hr.png?raw=true" width="100%"/>
 
-#### [Home 🏠](https://github.com/GyulyVGC/sniffnet/wiki) 
+### [Home 🏠](https://github.com/GyulyVGC/sniffnet/wiki) 
 
 <img alt="" src="https://github.com/GyulyVGC/sniffnet/blob/main/resources/repository/hr.png?raw=true" width="100%"/>
 
