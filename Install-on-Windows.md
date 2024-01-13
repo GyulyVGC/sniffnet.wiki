@@ -10,7 +10,7 @@ You can easily do that by following the next steps:
 3. follow the instructions on screen that will guide you during Sniffnet installation
 
 4. in the last page of the installer, in case you don't have Npcap installed on your system yet, click on the box `Open Npcap website` and then `Finish`; this will redirect you to the [Npcap installer download page](https://npcap.com/#download)
-<p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/56efc306-0287-4841-9bf2-f6a7b446d284"/></p>
+<p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/faed5904-b588-4206-9429-a4d28063918b"/></p>
 
 5. install Npcap, making sure to check the box `Install Npcap in WinPcap API-compatible Mode` during the installation
 <p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/c9b3b3c3-b1c9-4d54-9ad1-6a2bed861a20"/></p>
