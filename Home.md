@@ -24,12 +24,12 @@ The wiki was built with the aim of helping everyone to use Sniffnet during the e
 
 For your convenience, the wiki is divided into different sections, each one addressing specific aspects of the application.
 
-- **_Getting started_**: this first section wants to guide users through the installation of the app; accurate directions are provided based on the target operating system
+- **_Getting started_**: this first section wants to guide new users through the installation of the app; accurate directions are provided based on the target operating system
 
 - **_Setup the analysis_**: it provides instructions and tips to properly start a new traffic capture, either live or from a PCAP file
 
 - **_Internet traffic monitoring_**: section to be considered the core of the wiki, it aims to describe how Sniffnet makes it possible to obtain useful insights about Internet traffic
 
-- **_Advanced features_**: it gives additional hints needed to completely master all the application functionalities
+- **_Advanced features_**: it provides additional hints needed to completely master all the application functionalities
 
 - **_FAQ_**: last section of the wiki, it contains frequently asked questions about all kind of topics regarding Sniffnet
