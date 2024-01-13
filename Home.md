@@ -6,18 +6,17 @@
 
 <p><img alt="" src="https://github.com/GyulyVGC/sniffnet/blob/main/resources/repository/hr.png?raw=true" width="100%"/></p>
 
-> [!TIP]
-> **Welcome to the Sniffnet wiki!**
->
-> _You can consider this space a sort of user manual of the application._
+**Welcome to the Sniffnet wiki!**
 
 If you are here, there are good chances you are interested in learning how to use Sniffnet to its fullest potential.<br>
 This is the right place!
 
+> [!TIP]
+> _You can consider this space a sort of user manual of the application._
+
 Despite one of Sniffnet's cornerstones is to be usable in a straightforward way,
 the constant addition of new features is leading to a considerable evolution of the app,
-introducing the need for users to have a reference manual.
-
+introducing the need for users to have a reference manual. <br>
 The Sniffnet wiki wants to address this concern.
 
 <p><img alt="" src="https://github.com/GyulyVGC/sniffnet/blob/main/resources/repository/hr.png?raw=true" width="100%"/></p>
