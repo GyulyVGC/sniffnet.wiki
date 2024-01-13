@@ -2,15 +2,11 @@
 
 ### [Home 🏠](https://github.com/GyulyVGC/sniffnet/wiki) 
 
-***
-
 ### Getting started
 * [Install on Windows](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Windows)
 * [Install on Linux](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Linux)
 * [Install on macOS](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-macOS)
 * [Build from source](https://github.com/GyulyVGC/sniffnet/wiki/Build-from-source)
-
-***
 
 ### Setup the analysis 🚧 
 * [Live capture](https://github.com/GyulyVGC/sniffnet/wiki/Live-capture)
