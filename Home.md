@@ -31,6 +31,6 @@ For your convenience, the wiki is divided into **different sections**, each one 
 
 - [**_Internet traffic monitoring_**](https://github.com/GyulyVGC/sniffnet/wiki/Internet-traffic-monitoring): section to be considered the core of the wiki, it aims to describe how Sniffnet makes it possible to obtain useful insights about Internet traffic
 
-- [**_Advanced features_**](https://github.com/GyulyVGC/sniffnet/wiki/Advanced_features): it provides additional hints needed to completely master all the application functionalities
+- [**_Advanced features_**](https://github.com/GyulyVGC/sniffnet/wiki/Advanced-features): it provides additional hints needed to completely master all the application functionalities
 
 - [**_FAQ_**](https://github.com/GyulyVGC/sniffnet/wiki/FAQ): last section of the wiki, it contains frequently asked questions about all kind of topics regarding Sniffnet
