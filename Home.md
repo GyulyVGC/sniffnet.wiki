@@ -14,16 +14,16 @@ This is the right place!
 > [!TIP]
 > _You can consider this space a sort of user manual of the application._
 
-Despite one of Sniffnet's cornerstones is to be usable in a straightforward way,
-the constant addition of new features is leading to a considerable evolution of the app,
-introducing the need for users to have a reference manual. <br>
+Despite one of Sniffnet's cornerstones is to be usable in a **straightforward** way,
+the constant addition of new features is leading to a considerable **evolution of the app**,
+introducing the need for users to have a **reference manual**. <br>
 The Sniffnet wiki wants to address this concern.
 
 <p><img alt="" src="https://github.com/GyulyVGC/sniffnet/blob/main/resources/repository/hr.png?raw=true" width="100%"/></p>
 
-The wiki was built with the aim of helping everyone to use Sniffnet during the entirety of its life-cycle: from installation, to basic usage, to more advanced functionalities.
+The wiki was built with the aim of **helping everyone to use Sniffnet during the entirety of its life-cycle**: from installation, to basic usage, to more advanced functionalities.
 
-For your convenience, the wiki is divided into different sections, each one addressing specific aspects of the application.
+For your convenience, the wiki is divided into **different sections**, each one addressing specific aspects of the application.
 
 - [**_Getting started_**](https://github.com/GyulyVGC/sniffnet/wiki/Getting-started): this first section wants to guide new users through the installation of the app; accurate directions are provided based on the target operating system
 
