@@ -38,4 +38,4 @@ For your convenience, the wiki is divided into **different sections**, each one 
 ***
 
 > [!NOTE]
-> _If you are interested in a more-in-depth discussion, you can also check out the [dissertation about Sniffnet](https://github.com/GyulyVGC/sniffnet/blob/main/resources/thesis.pdf), which is an all-encompassing document covering development, implementation, and maintenance aspects of the application (up to version 1.2)._
+> _If you are interested in a more-in-depth dissertation, you can also check out the [thesis about Sniffnet](https://github.com/GyulyVGC/sniffnet/blob/main/resources/thesis.pdf), which is an all-encompassing document covering development, implementation, and maintenance aspects of the application (up to version 1.2)._
