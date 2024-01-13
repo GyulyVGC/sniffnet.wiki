@@ -13,17 +13,9 @@ You can easily do that by following the next steps:
 <p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/56efc306-0287-4841-9bf2-f6a7b446d284"/></p>
 
 5. install Npcap, making sure to check the box `Install Npcap in WinPcap API-compatible Mode` during the installation
+<p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/c9b3b3c3-b1c9-4d54-9ad1-6a2bed861a20"/></p>
 
 6. and... you are finally ready to comfortably monitor your Internet traffic with Sniffnet! 🕵️‍♂️
-
-***
-
-> [!NOTE]
-> tbd
-
-
-> [!WARNING]
-> tbd
 
 
 
