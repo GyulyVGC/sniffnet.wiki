@@ -36,4 +36,6 @@ For your convenience, the wiki is divided into **different sections**, each one 
 ***
 
 > [!NOTE]
+> _The wiki is mainly thought for end-users of the application._
+>
 > _If you are interested in a more technical dissertation, you can check out the [thesis about Sniffnet](https://github.com/GyulyVGC/sniffnet/blob/main/resources/thesis.pdf), which is an all-encompassing document covering development, implementation, and maintenance aspects of the application (up to version 1.2)._
