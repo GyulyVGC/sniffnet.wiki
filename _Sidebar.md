@@ -1,5 +1,7 @@
 ### [Home 🏠](https://github.com/GyulyVGC/sniffnet/wiki) 
 
+***
+
 ### Getting started
 * [Install on Windows](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Windows)
 * [Install on Linux](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Linux)
@@ -19,5 +21,3 @@
 * [Address and port filters](https://github.com/GyulyVGC/sniffnet/wiki/Address-and-port-filters)
 * [Custom themes](https://github.com/GyulyVGC/sniffnet/wiki/Custom-themes)
 * [Custom databases](https://github.com/GyulyVGC/sniffnet/wiki/Custom-databases)
-
-### FAQ 🚧
