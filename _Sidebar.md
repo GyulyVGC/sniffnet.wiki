@@ -26,6 +26,6 @@
 
 ***
 
-### [FAQ ❓](https://github.com/GyulyVGC/sniffnet/FAQ) 
+### [FAQ ❓](https://github.com/GyulyVGC/sniffnet/wiki/FAQ) 
 
 ***
