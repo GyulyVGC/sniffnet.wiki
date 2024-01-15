@@ -1,3 +1,22 @@
+This page is a collection of the most **common questions** about Sniffnet.
+
+Jump to:
+- [Installation problems](#Installation-problems)
+- [Graphical problems](#Graphical-problems)
+- [Generic questions](#Generic-questions)
+
+***
+
+### Installation problems
+
+***
+
+### Graphical problems
+
+***
+
+### Generic questions
+
 <details>
 
 <summary><i>Can I use Sniffnet on the web?</i></summary>
