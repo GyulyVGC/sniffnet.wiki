@@ -25,3 +25,7 @@
 * [Custom databases](https://github.com/GyulyVGC/sniffnet/wiki/Custom-databases)
 
 ***
+
+### [FAQ ❓](https://github.com/GyulyVGC/sniffnet/FAQ) 
+
+***
