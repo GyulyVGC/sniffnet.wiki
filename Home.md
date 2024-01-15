@@ -33,6 +33,8 @@ For your convenience, the wiki is divided into **different sections**, each one 
 
 - [**_Advanced features_**](https://github.com/GyulyVGC/sniffnet/wiki/Advanced-features): last section of the wiki, it covers additional topics needed to completely master all the application functionalities
 
+Moreover, there's also a [**_FAQ_**](https://github.com/GyulyVGC/sniffnet/wiki/FAQ) page listing some of the most common questions about the application.
+
 ***
 
 > [!NOTE]
