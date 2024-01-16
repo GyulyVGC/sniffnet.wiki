@@ -59,4 +59,4 @@ This page features a collection of the most **common questions** about Sniffnet,
 
 ### General questions
 
-- Why does Sniffnet ask for my password at application start on macOS? (installed via the `dmg` package)
+- Why does Sniffnet require my password at application start on macOS? (installed via the `dmg` package)
