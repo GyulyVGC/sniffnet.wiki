@@ -6,7 +6,12 @@
 
 ***
 
-**Welcome to the Sniffnet wiki!**
+<div align="center">
+<img width="30%" src="https://github.com/GyulyVGC/sniffnet/assets/100347457/260193b2-5e9e-4928-a0c2-fa534f74cce5"/>
+
+**_Welcome to the Sniffnet wiki!_**
+</div>
+
 
 If you are here, there are good chances you are interested in learning how to use Sniffnet to its fullest potential.<br>
 This is the right place!
