@@ -27,6 +27,7 @@ This page features a collection of the most **common questions** about Sniffnet,
 - Country flags are shown as black rectangles, how can I fix the problem?
 - The graphical interface keeps glitching, how can I fix the problem?
 - When selecting the `Settings` -> `Style` tab Sniffnet crashes, how can I fix the problem?
+- Font size and application window are too large, how can I fix the problem?
 - Permission denied...
 - PCAP error...
 
