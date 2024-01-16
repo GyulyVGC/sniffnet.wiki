@@ -47,5 +47,6 @@ This page features a collection of the most **common questions** about Sniffnet,
 - What are the main differences between Sniffnet and Wireshark?
 - How many packets per second can Sniffnet handle?
 - Does Sniffnet support import and export of packet capture files?
+- Does Sniffnet support ICMP traffic?
 - Can Sniffnet be used as a firewall?
 - Can I see which applications/processes are generating network traffic?
