@@ -3,24 +3,36 @@
 
 ***
 
-This page is a collection of the most **common questions** about Sniffnet.
-
-Jump to:
-- [Installation problems](#Installation-problems)
-- [Graphical problems](#Graphical-problems)
-- [Generic questions](#Generic-questions)
+This page features a collection of the most **common questions** about Sniffnet, divided by topic:
+- [Installation](#Installation)
+- [Usage problems](#Usage-problems)
+- [Features and functionalities](#Features-and-functionalities)
 
 ***
 
-### Installation problems
+### Installation
+
+> [!NOTE]
+> Installation-related problems can be fixed by reading the [_Getting started_](https://github.com/GyulyVGC/sniffnet/wiki/Getting-started) section. Such issues are not reported here.
+
+- Can I install Sniffnet on Linux via Flatpak, AppImage, and other kinds of package?
+- Can I install Sniffnet on my mobile device?
+- Can I install Sniffnet on Windows 7?
+
 
 ***
 
-### Graphical problems
+### Usage problems
+
+- Country flags are shown as black rectangles, how can I fix the problem?
+- The graphical interface keeps glitching, how can I fix the problem?
+- When selecting the `Settings` -> `Style` tab Sniffnet crashes, how can I fix the problem?
+- Permission denied...
+- PCAP error...
 
 ***
 
-### Generic questions
+### Features and functionalities
 
 <details>
 
@@ -31,3 +43,6 @@ Jump to:
 > Web support is planned (see [#57](https://github.com/GyulyVGC/sniffnet/issues/57)) but unluckily this is **not** a feature that will be implemented in the short term.
 
 </details>
+
+- How many packets per second can Sniffnet handle?
+- Does Sniffnet support import and export of packet capture files?
