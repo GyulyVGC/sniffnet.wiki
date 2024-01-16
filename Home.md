@@ -1,5 +1,3 @@
-# Sniffnet wiki
-
 > [!WARNING]
 > ### 🚧 This space is under maintenance and will be used to host a user manual of the application
 > The completion of the wiki is expected to be coincident with the release of Sniffnet v1.3.0
@@ -9,7 +7,7 @@
 <div align="center">
 <img width="40%" src="https://github.com/GyulyVGC/sniffnet/assets/100347457/260193b2-5e9e-4928-a0c2-fa534f74cce5"/>
 
-**_Welcome to the Sniffnet wiki!_**
+**_Welcome to the Sniffnet Wiki!_**
 </div>
 
 
@@ -22,7 +20,7 @@ This is the right place!
 Despite one of Sniffnet's cornerstones is to be usable in a **straightforward** way,
 the constant addition of new features is leading to a considerable **evolution of the app**,
 introducing the need for users to have a **reference manual**. <br>
-The Sniffnet wiki wants to address this concern.
+The Sniffnet Wiki wants to address this concern.
 
 ***
 
