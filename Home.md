@@ -14,7 +14,7 @@
 If you are here, there are good chances you are interested in learning how to use Sniffnet to its fullest potential.<br>
 This is the right place!
 
-> [!TIP]
+> [!NOTE]
 > _You can consider this space a sort of user manual of the application._
 
 Despite one of Sniffnet's cornerstones is to be usable in a **straightforward** way,
