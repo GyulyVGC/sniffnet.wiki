@@ -4,22 +4,23 @@
 ***
 
 This page features a collection of the most **common questions** about Sniffnet, divided by topic:
-- [Installation](#Installation)
-- [Usage problems](#Usage-problems)
 - [Features and functionalities](#Features-and-functionalities)
+- [Usage problems](#Usage-problems)
+- [Platforms](#Platforms)
 - [General questions](#General-questions)
 
 ***
 
-### Installation
+### Features and functionalities
 
-> [!NOTE]
-> Installation-related problems can be fixed by reading the [_Getting started_](https://github.com/GyulyVGC/sniffnet/wiki/Getting-started) section. Such issues are not reported here.
-
-- Can I install Sniffnet on Linux via Flatpak, AppImage, and other kinds of package?
-- Can I install Sniffnet on my mobile device?
-- Can I install Sniffnet on Windows 7?
-
+- What are the main differences between Sniffnet and Wireshark?
+- How many packets per second can Sniffnet handle?
+- Does Sniffnet support import and export of packet capture files?
+- Does Sniffnet support ICMP traffic?
+- Can Sniffnet be used as a firewall?
+- Can I see which applications/processes are generating network traffic?
+- Can I inspect packets payloads with Sniffnet?
+- Can Sniffnet be used to monitor a remote host?
 
 ***
 
@@ -34,7 +35,7 @@ This page features a collection of the most **common questions** about Sniffnet,
 
 ***
 
-### Features and functionalities
+### Platforms
 
 <details>
 
@@ -46,17 +47,17 @@ This page features a collection of the most **common questions** about Sniffnet,
 
 </details>
 
-- What are the main differences between Sniffnet and Wireshark?
-- How many packets per second can Sniffnet handle?
-- Does Sniffnet support import and export of packet capture files?
-- Does Sniffnet support ICMP traffic?
-- Can Sniffnet be used as a firewall?
-- Can I see which applications/processes are generating network traffic?
-- Can I inspect packets payloads with Sniffnet?
-- Can Sniffnet be used to monitor a remote host?
+- Can I install Sniffnet on Linux via Flatpak, AppImage, and other kinds of package?
+- Can I install Sniffnet on my mobile device?
+- Can I install Sniffnet on Windows 7?
 
 ***
 
 ### General questions
 
 - Why does Sniffnet require my password at application start on macOS? (installed via the `dmg` package)
+
+***
+
+> [!NOTE]
+> Installation-related questions will most likely be answered by reading the [_Getting started_](https://github.com/GyulyVGC/sniffnet/wiki/Getting-started) section. Such questions are not reported here.
