@@ -7,6 +7,7 @@ This page features a collection of the most **common questions** about Sniffnet,
 - [Installation](#Installation)
 - [Usage problems](#Usage-problems)
 - [Features and functionalities](#Features-and-functionalities)
+- [General questions](#General-questions)
 
 ***
 
@@ -53,3 +54,9 @@ This page features a collection of the most **common questions** about Sniffnet,
 - Can I see which applications/processes are generating network traffic?
 - Can I inspect packets payloads with Sniffnet?
 - Can Sniffnet be used to monitor a remote host?
+
+***
+
+### General questions
+
+- Why does Sniffnet ask for my password at application start on macOS? (installed via the `dmg` package)
