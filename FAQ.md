@@ -7,7 +7,6 @@ This page features a collection of the most **common questions** about Sniffnet,
 - [Features and functionalities](#Features-and-functionalities)
 - [Usage problems](#Usage-problems)
 - [Platforms](#Platforms)
-- [General questions](#General-questions)
 
 > [!NOTE]
 > Installation-related questions are **not** reported here; see the [_Getting started_](https://github.com/GyulyVGC/sniffnet/wiki/Getting-started) section for such kind of doubts.
@@ -53,9 +52,3 @@ This page features a collection of the most **common questions** about Sniffnet,
 - Can I use Sniffnet on Windows 7?
 - Can I use Sniffnet on my mobile device?
 - Is a Flatpak or AppImage of Sniffnet available to install the app on Linux?
-
-***
-
-### General questions
-
-- Why does Sniffnet require my password at application start on macOS? (installed via the `dmg` package)
