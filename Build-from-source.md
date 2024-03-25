@@ -11,7 +11,7 @@ You can do that by following the next steps:
 
 1. [install the Rust programming language](https://www.rust-lang.org/tools/install) on your machine, making sure to follow all the required steps
 
-2. install all the needed [build dependencies](https://github.com/GyulyVGC/sniffnet#required-dependencies) for Sniffnet
+2. install all the needed [build dependencies](https://github.com/GyulyVGC/sniffnet/wiki/Required-dependencies) for Sniffnet
 
 3. clone Sniffnet repository locally:
 ``` sh
