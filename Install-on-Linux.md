@@ -11,15 +11,7 @@ You can easily do that by following the next steps:
 ***
 
 > [!NOTE]
-> Installing Sniffnet via the provided packages should automatically add all the needed dependencies; if this is not the case, remember that the following dependencies are needed to run the application:
-> - On [Debian-based](https://en.wikipedia.org/wiki/List_of_Linux_distributions#Debian-based) distributions:
->    - `libpcap`
->    - `libasound2`
->    - `libfontconfig1`
-> - On [RPM-based](https://en.wikipedia.org/wiki/List_of_Linux_distributions#RPM-based) distributions:
->    - `libpcap`
->    - `alsa-lib`
->    - `fontconfig`
+> Installing Sniffnet via the provided packages should automatically add all the needed dependencies; if this is not the case, check the [required dependencies page](https://github.com/GyulyVGC/sniffnet/wiki/Required-dependencies).
 
 > [!WARNING]
 > If you decide to download Sniffnet in an alternative way (e.g., using a dedicated package manager), remember that you may need to set capabilities to correctly inspect a network adapter:
