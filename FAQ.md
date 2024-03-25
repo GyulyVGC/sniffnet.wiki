@@ -3,13 +3,10 @@
 
 ***
 
-This page features a collection of the most **common questions** about Sniffnet, divided by topic:
+This page collects some of the most **common questions** about Sniffnet, divided by topic:
 - [Features and functionalities](#Features-and-functionalities)
 - [Usage problems](#Usage-problems)
 - [Platforms](#Platforms)
-
-> [!NOTE]
-> Installation-related questions are **not** reported here; see the [_Getting started_](https://github.com/GyulyVGC/sniffnet/wiki/Getting-started) section for such kind of doubts.
 
 ***
 
