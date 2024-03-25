@@ -1,3 +1,6 @@
+Are you ready to start using Sniffnet? <br>
+First of all we have to make sure your environment is setup correctly — don't worry this will take at most 5 minutes.
+
 Depending on your operating system, you may need to install some dependencies to properly run Sniffnet:
 
 <details>
