@@ -13,7 +13,7 @@ You can do that by following the next steps:
 
 2. install all the needed [build dependencies](https://github.com/GyulyVGC/sniffnet/wiki/Required-dependencies) for Sniffnet
 
-3. clone Sniffnet repository locally:
+3. clone Sniffnet repository locally
 
 4. run the command `cargo build` from the cloned repository directory
 
