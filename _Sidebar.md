@@ -14,7 +14,7 @@
 ### Setup the analysis 🚧 
 * [Network adapter selection](https://github.com/GyulyVGC/sniffnet/wiki/Network-adapter-selection)
 * [Filters configuration](https://github.com/GyulyVGC/sniffnet/wiki/Filters-configuration)
-* [Captures export](https://github.com/GyulyVGC/sniffnet/wiki/Captures-export)
+* [Capture export](https://github.com/GyulyVGC/sniffnet/wiki/Capture-export)
 
 ### Internet traffic monitoring 🚧
 * [Traffic overview](https://github.com/GyulyVGC/sniffnet/wiki/Traffic-overview)
