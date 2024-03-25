@@ -5,7 +5,7 @@
 ***
 
 <div align="center">
-<img width="450" src="https://github.com/GyulyVGC/sniffnet/assets/100347457/260193b2-5e9e-4928-a0c2-fa534f74cce5"/>
+<img width="450px" src="https://github.com/GyulyVGC/sniffnet/assets/100347457/260193b2-5e9e-4928-a0c2-fa534f74cce5"/>
 
 **_Welcome to the Sniffnet Wiki!_**
 </div>
@@ -13,9 +13,6 @@
 
 If you are here, there are good chances you are interested in learning how to use Sniffnet to its fullest potential.<br>
 This is the right place!
-
-> [!NOTE]
-> _You can consider this space a sort of user manual of the application._
 
 Despite one of Sniffnet's cornerstones is to be usable in a **straightforward** way,
 the constant addition of new features is leading to a considerable **evolution of the app**,
@@ -26,15 +23,15 @@ The Sniffnet Wiki wants to address this concern.
 
 For your convenience, the wiki is divided into **different sections**, each one addressing specific aspects of the application:
 
-- [**_Getting started_**](https://github.com/GyulyVGC/sniffnet/wiki/Getting-started): this first section wants to guide new users through the installation of the app; accurate directions are provided based on the target operating system
+- [**_Getting started_**](https://github.com/GyulyVGC/sniffnet/wiki/Getting-started): the first section wants to guide new users through the installation of the app; accurate directions are provided based on the target operating system
 
-- [**_Setup the analysis_**](https://github.com/GyulyVGC/sniffnet/wiki/Setup-the-analysis): it provides instructions and tips to properly start a new traffic capture, either live or from a PCAP file
+- [**_Setup the analysis_**](https://github.com/GyulyVGC/sniffnet/wiki/Setup-the-analysis): it provides instructions and tips to properly start a new network traffic capture
 
 - [**_Internet traffic monitoring_**](https://github.com/GyulyVGC/sniffnet/wiki/Internet-traffic-monitoring): core part of the wiki, it aims to describe how Sniffnet makes it possible to obtain useful insights about Internet traffic
 
-- [**_Advanced features_**](https://github.com/GyulyVGC/sniffnet/wiki/Advanced-features): last section of the wiki, it covers additional topics needed to completely master all the application functionalities
+- [**_Advanced features_**](https://github.com/GyulyVGC/sniffnet/wiki/Advanced-features): it covers additional topics needed to completely master all the application functionalities
 
-Moreover, there's also a [**_FAQ_**](https://github.com/GyulyVGC/sniffnet/wiki/FAQ) page listing some of the most common questions about the application.
+Moreover, there's also a [**_FAQ page_**](https://github.com/GyulyVGC/sniffnet/wiki/FAQ) answering some of the most common questions about the application.
 
 ***
 
