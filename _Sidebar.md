@@ -12,8 +12,9 @@
 * [Build from source](https://github.com/GyulyVGC/sniffnet/wiki/Build-from-source)
 
 ### Setup the analysis 🚧 
-* [Live capture](https://github.com/GyulyVGC/sniffnet/wiki/Live-capture)
-* [File capture](https://github.com/GyulyVGC/sniffnet/wiki/File-capture)
+* [Choosing a traffic source](https://github.com/GyulyVGC/sniffnet/wiki/Choosing-a-traffic-source)
+* [Setting filters](https://github.com/GyulyVGC/sniffnet/wiki/Setting-filters)
+* [Exporting captures](https://github.com/GyulyVGC/sniffnet/wiki/Exporting-captures)
 
 ### Internet traffic monitoring 🚧
 * [Traffic overview](https://github.com/GyulyVGC/sniffnet/wiki/Traffic-overview)
