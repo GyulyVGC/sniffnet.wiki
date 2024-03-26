@@ -1,4 +1,6 @@
-_Contents of this section_:
+This section is the core of the wiki, aiming to describe how Sniffnet makes it possible to obtain useful insights about Internet traffic.
+
+_Contents_:
 * [Traffic overview](https://github.com/GyulyVGC/sniffnet/wiki/Traffic-overview)
 * [Network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts)
 * [Services](https://github.com/GyulyVGC/sniffnet/wiki/Services)
