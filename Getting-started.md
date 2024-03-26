@@ -1,4 +1,6 @@
-_Contents of this section_:
+This section wants to guide new users through the installation of the app; accurate directions are provided based on the target operating system.
+
+_Contents_:
 * [Required dependencies](https://github.com/GyulyVGC/sniffnet/wiki/Required-dependencies)
 * [Install on Windows](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Windows)
 * [Install on Linux](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Linux)
