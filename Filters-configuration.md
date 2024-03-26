@@ -38,7 +38,7 @@ This filter enables to accept only the Internet traffic whose **source or destin
 
 The filter is changed by typing a new value in the text input box, which can accept a single IPv4/IPv6 address or a **list of comma-separated values**.
 
-What makes this filter even more powerful is that you each of the values of the list can be not only a specific address but also a **range**. <br>
+What makes this filter even more powerful is that each of the values of the list can be not only a specific address but also a **range**. <br>
 A range is defined as its lower and upper bounds separated by a _dash_ character (`-`).
 
 For **example**, the following picture reports a filter accepting only network packets that have source or destination address in the range `192.168.1.x` or equal to `8.8.8.8`.
@@ -55,3 +55,18 @@ In case of invalid filter definitions, the border of the text input will become 
 </div>
 
 By default, all the IPv4 and all the IPv6 addresses are set to be subject of analysis.
+
+## Port
+
+This filter enables to accept only the Internet traffic whose **source or destination transport port** is equal to the value specified.
+
+The filter is changed by typing a new value in the text input box, which can accept a single port number or a **list of comma-separated values**. <br>
+Similarly to the address filter, also the port filter is highly customisable and supports ranges of values as explained above. <br>
+
+For **example**, the following picture reports a filter accepting only network packets that have source or destination port in the range `0-1024` or equal to `19220` or `62078`.
+
+<div align="center">
+<img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/f2233891-794e-444f-9db0-6515eb85c98f">
+</div>
+
+Also in this case the value you input is real-time validated and by default all the ports are set to be subject of analysis.
