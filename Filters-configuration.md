@@ -36,4 +36,22 @@ Remember that for this filter to be valid at least one of the available protocol
 
 This filter enables to accept only the Internet traffic whose **source or destination IP address** is equal to the value specified.
 
-This filter is able to accept a **list of comma-separated values**
+The filter is changed by typing a new value in the text input box, which can accept a single IPv4/IPv6 address or a **list of comma-separated values**.
+
+What makes this filter even more powerful is that you each of the values of the list can be not only a specific address but also a **range**. <br>
+A range is defined as its lower and upper bounds separated by a _dash_ character (`-`).
+
+For **example**, the following picture reports a filter accepting only network packets that have source or destination address in the range `192.168.1.x` or equal to `8.8.8.8`.
+
+<div align="center">
+<img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/8d03cd37-3655-4259-9809-431fc637510b">
+</div>
+
+The value you input is **validated in real-time**, so that you immediately know whether the specified filter is valid or not. <br>
+In case of invalid filter definitions, the border of the text input will become red and you won't be able to start monitoring traffic.
+
+<div align="center">
+<img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/a4bf1dea-fba0-425b-a422-2d59f89c100e">
+</div>
+
+By default, all the IPv4 and all the IPv6 addresses are set to be subject of analysis.
