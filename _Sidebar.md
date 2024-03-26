@@ -11,7 +11,7 @@
 * [Install on macOS](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-macOS)
 * [Build from source](https://github.com/GyulyVGC/sniffnet/wiki/Build-from-source)
 
-### Setup the analysis 🚧 
+### Setup the analysis
 * [Network adapter selection](https://github.com/GyulyVGC/sniffnet/wiki/Network-adapter-selection)
 * [Filters configuration](https://github.com/GyulyVGC/sniffnet/wiki/Filters-configuration)
 * [PCAP file export](https://github.com/GyulyVGC/sniffnet/wiki/PCAP-file-export)
