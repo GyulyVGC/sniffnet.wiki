@@ -4,10 +4,10 @@ For this reason, you can optionally **apply filters** on the data analysed and d
 [pic]
 
 You can selectively configure **different types of filter**:
-- IP version
-- Protocol
-- Address
-- Port
+- [IP version](#ip-version)
+- [Protocol](#protocol)
+- [Address](#address)
+- [Port](#port)
 
 In the following, we'll go through each of them.
 
@@ -26,6 +26,7 @@ By default, all the three protocols are set to be subject of analysis. <br>
 
 > [!NOTE]
 >
-> Other existing protocols than TCP, UDP, and ICMP are currently unsupported by Sniffnet and won't be monitored in any case.
+> Protocols different from TCP, UDP, and ICMP are currently unsupported by Sniffnet and won't be monitored in any case. <br>
+> ICMP includes both ICMPv4 and ICMPv6.
 
 Remember that for this filter to be valid at least one of the available protocols must be selected, otherwise you won't be able to start monitoring traffic.
