@@ -18,6 +18,8 @@ The currently selected adapter has its border highlighted, and you can select a 
 By **default**, Sniffnet will select the adapter that's marked as the main network interface by the system, but this is not guaranteed to be the traffic source you actually want to inspect.<br>
 Typically, you'll want to inspect your Ethernet adapter, that's the one exchanging most of the traffic _incoming to_ or _outgoing from_ your machine.
 
-A possible, easy way to **choose the correct adapter** is to look at the list of its addresses: there are good chances that the interface you want to monitor has an active IPv4 address; you can easily recognise them because composed of 4 numbers separated by a _dot_ character (`.`) — in the picture above this is the case of the `en0` adapter with IPv4 address `192.168.1.113`.
+> [!TIP]
+>
+> A possible, easy way to **choose the correct adapter** is to look at the list of its addresses: there are good chances that the interface you want to monitor has an active IPv4 address; you can easily recognise them because composed of 4 numbers separated by a _dot_ character (`.`) — in the picture above this is the case of the `en0` adapter with IPv4 address `192.168.1.113`.
 
 In case the default adapter is not what you meant to inspect, **Sniffnet will remember your selection** so that when you'll restart again the app you won't have to worry about this aspect any longer.
