@@ -29,7 +29,7 @@ This section also features two handy buttons that enable to quickly **change the
 By default, the gathered data are represented in **bytes**, but if you prefer you can switch the unit of representation to network **packets**.
 
 Finally, in this portion of the page are reported some other general attributes about the ongoing analysis:
-- **active filters**: reports whether filters were previously configured for this capture; if affirmative, an `ℹ️` icon will be present and hovering over it will show more details about the filters value
+- **active filters**: indicate whether filters were previously configured for this capture; if affirmative, an `ℹ️` icon will be present and hovering over it will show more details about the filters value
 - **filtered bytes**: the total amount of bytes filtered according to the specified filters
 - **filtered packets**: the total number of network packets filtered according to the specified filters
 - **dropped packets**: number of packets lost because they weren't processed fast enough — such a value should be as low as possible
