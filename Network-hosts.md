@@ -17,7 +17,7 @@ These 3 parameters, in the order, are displayed for each of the hosts in this se
 The geolocation of an host has **country-wide granularity** and is represented by the corresponding **flag**. <br>
 Hovering over the flag will display the country code, in case you are having troubles to recognise it.
 
-The geographical location is determined based on the host IP address, performing lookups against an [MMDB](https://maxmind.github.io/MaxMind-DB/) database natively integrated in Sniffnet.
+The geographical location is **based on the host IP address**, and it's retrieved performing a lookup against an [MMDB](https://maxmind.github.io/MaxMind-DB/) database natively integrated in Sniffnet.
 
 > [!NOTE]
 >
@@ -26,3 +26,12 @@ The geographical location is determined based on the host IP address, performing
 > It permits the best performance on IP lookups, and it's suitable for use in a production environment. <br>
 > 
 > This application includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com/
+
+This file format potentially allows Sniffnet to execute hundreds of different IP lookups in a matter of a few milliseconds.
+
+## Domain name
+
+Put in simple terms, this parameter can identify:
+
+- the **resource provided** by an host through the Internet (such as a website or an email service) in case of a **server** host
+- the **name of the host itself** in case of an **individual** host computer — this is typical for devices in the same local network we are monitoring
