@@ -32,4 +32,8 @@ Finally, in this portion of the page are reported some other general attributes 
 - **active filters**: reports whether filters were previously configured for this capture; if affirmative, an `ℹ️` icon will be present and hovering over it will show more details about the filters value
 - **filtered bytes**: the total amount of bytes filtered according to the specified filters
 - **filtered packets**: the total number of network packets filtered according to the specified filters
-- **dropped packets**: number of packets lost because they weren't processed fast enough — this number should be as low as possible
+- **dropped packets**: number of packets lost because they weren't processed fast enough — such a value should be as low as possible
+
+***
+
+The bottom section of the _Overview_ page included further insights about [network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts) and [services](https://github.com/GyulyVGC/sniffnet/wiki/Services), which will be discussed in the next dedicated sections.
