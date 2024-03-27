@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!WARNING]
 > This guide is to be followed by programmers who intend to contribute to the project.
 >
 > If you just want to use the application, it's suggested to follow the installation guide for your specific operating system: [Windows](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Windows) | [Linux](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Linux) | [macOS](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-macOS)
