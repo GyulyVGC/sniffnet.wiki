@@ -47,4 +47,8 @@ Typically Autonomous System Names (ASN) are written all caps, and they are retri
 
 ***
 
-Now that you have a more solid background about what a network host is, you should have all the ingredients necessary to better understand the nature of the Internet activity of your machine: _who_ it's contacting, _where_ your data are directed to, and _how much_ traffic is each source generating.
+Now that you have a more solid background about what a network host is, you should have all the ingredients necessary to better understand the **nature of the Internet activity** of your machine: _who_ it's contacting, _where_ your data are directed to, and _how much_ traffic is each source generating.
+
+> [!TIP]
+>
+> As you may have already noticed, for each hosts is also reported an horizontal row whose length is directly proportional to the amount of data exchanged by the host, and whose colours represent the traffic direction (incoming or outgoing).
