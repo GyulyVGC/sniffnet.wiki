@@ -25,7 +25,7 @@ In addition to the name of the device it's reported its **link type**, that defi
 > In addition to Ethernet, Sniffnet supports monitoring network adapters based on **raw IPv4**, **raw IPv6**, and **Null/Loopback**. <br>
 > Other link types are currently unsupported, but this shouldn't be a problem for the vast majority of use cases.
 
-This section also features two handy buttons that enables to quickly **change the unit of data displayed** in the whole _Overview_ page. <br>
+This section also features two handy buttons that enable to quickly **change the unit of data displayed** in the whole _Overview_ page. <br>
 By default, the gathered data are represented in **bytes**, but if you prefer you can switch the unit of representation to network **packets**.
 
 Finally, in this portion of the page are reported some other general attributes about the ongoing analysis:
