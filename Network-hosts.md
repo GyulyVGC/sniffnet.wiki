@@ -51,4 +51,8 @@ Now that you have a more solid background about what a network host is, you shou
 
 > [!TIP]
 >
-> As you may have already noticed, for each hosts is also reported an horizontal row whose length is directly proportional to the amount of data exchanged by the host, and whose colours represent the traffic direction (incoming or outgoing).
+> As you may have already noticed, for each hosts is also reported an horizontal row whose length is directly proportional to the **amount of data exchanged** by the host, and whose colours represent the traffic **direction** (incoming or outgoing).
+
+> [!TIP]
+>
+> By default hosts are sorted according to **most recent** timestamp they were last seen, but you can decide to change their order by clicking on the _double arrows_ icon; in this way, you can set the hosts to be ordered according to **most** or **least** amount of data exchanged.
