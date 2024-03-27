@@ -24,3 +24,9 @@ In addition to the name of the device it's reported its **link type**, that defi
 > As of today the most common link type is **Ethernet**, a technology widely adopted both by local and wide area networks. <br>
 > In addition to Ethernet, Sniffnet supports monitoring network adapters based on **raw IPv4**, **raw IPv6**, and **Null/Loopback**. <br>
 > Other link types are currently unsupported, but this shouldn't be a problem for the vast majority of use cases.
+
+This section also features two handy buttons that enables to quickly **change the unit of data displayed** in the whole _Overview_ page. <br>
+By default, the gathered data are represented in **bytes**, but if you prefer you can switch the unit of representation to network **packets**.
+
+Finally, in this portion of the page are reported some other general attributes about the ongoing analysis:
+- **active filters**: reports whether filters were previously configured for this capture; if affirmative, an icon will be present and hovering over it will show more details about the filters value
