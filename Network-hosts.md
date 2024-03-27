@@ -43,4 +43,8 @@ In the event a rDNS fails, the IP address itself will be used as domain name for
 
 An **Autonomous System** (AS) is an **administrative entity** that has the control over a very large network or group of networks characterised by a common routing policy. 
 
-Typically, Autonomous System Names (ASN) are written all caps, and they are retrieved by Sniffnet via MMDB lookups, in a similar way to what already discussed for geographical locations.
+Typically Autonomous System Names (ASN) are written all caps, and they are retrieved by Sniffnet via MMDB lookups, in a similar way to what already discussed for geographical locations.
+
+***
+
+Now that you have a more solid background about what a network host is, you should have all the ingredients necessary to better understand the nature of the Internet activity of your machine: _who_ it's contacting, _where_ your data are directed to, and _how much_ traffic is each source generating.
