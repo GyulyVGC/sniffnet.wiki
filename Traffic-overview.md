@@ -36,4 +36,4 @@ Finally, in this portion of the page are reported some other general attributes 
 
 ***
 
-The bottom section of the _Overview_ page included further insights about [network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts) and [services](https://github.com/GyulyVGC/sniffnet/wiki/Services), which will be discussed in the next dedicated sections.
+The bottom section of the _Overview_ page includes further insights about [network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts) and [services](https://github.com/GyulyVGC/sniffnet/wiki/Services), which will be discussed in the next dedicated sections.
