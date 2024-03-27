@@ -7,8 +7,8 @@ As the name suggests, this page provides an high-level overview of your traffic 
 
 The most prominent section of the page is a **live chart** depicting the **traffic rate** relative to the latest 30 seconds of analysis:
 
-- the upper part of the chart represents **incoming** data intensity, that is the amount of data your machine is _receiving from_ the network every second
-- in a similar way the bottom part of the chart reports **outgoing** data, or in other words the traffic that your machine is _sending to_ other hosts
+- the upper part of the chart represents **incoming** data intensity, or in other words the amount of data your machine is _receiving from_ the network every second
+- in a similar way the bottom part of the chart reports **outgoing** data intensity, that is the traffic your machine is _sending to_ other hosts
 
 The chart is updated once per second to always display the most recent activity, reporting on the horizontal axis the number of seconds elapsed since the start of the monitoring session.
 
