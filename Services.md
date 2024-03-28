@@ -26,7 +26,7 @@ In the following are reported **some examples** of the most common services with
 
 > [!TIP]
 >
-> Having a look at the services involved will immediately give you an idea about the **nature of your Internet traffic**.
+> Having a look at the services involved will immediately give you a better idea about the **nature of your Internet traffic**.
 
 Network services are inferred from the transport protocol and port number,
 following the convention maintained by [IANA](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml).
