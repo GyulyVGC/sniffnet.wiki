@@ -12,13 +12,13 @@ In the following are reported **some examples** of the most common services with
 
 <div align="center">
 
-| Service      | Function                                                     |
-|--------------|--------------------------------------------------------------|
-| HTTP         | Documents transmission for the World Wide Web                |
-| DNS          | Conversion of human readable domain names into IP addresses  |
-| SSH          | Secure remote login and file transfer                        |
-| DHCP         | Automatic IP address assignment to devices part of a network |
-| IMAP         | Retrieval of email messages from a mail server               |
+| Service      | Function                                                      |
+|--------------|---------------------------------------------------------------|
+| HTTP         | Documents transmission for the World Wide Web                 |
+| DNS          | Translation of human readable domain names into IP addresses  |
+| SSH          | Secure remote login and file transfer                         |
+| DHCP         | Automatic IP address assignment to devices part of a network  |
+| IMAP         | Retrieval of email messages from a mail server                |
 
 </div>
 
