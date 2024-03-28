@@ -51,7 +51,7 @@ Now that you have a more solid background about what a network host is, you shou
 
 > [!NOTE]
 >
-> As you may have already noticed, for each hosts is also reported an horizontal row whose length is directly proportional to the **amount of data exchanged** by the host, and whose colours represent the traffic **direction** (incoming or outgoing).
+> As you may have already noticed, for each hosts it's also reported an horizontal row whose length is directly proportional to the **amount of data exchanged** by the host, and whose colours represent the traffic **direction** (incoming or outgoing).
 
 > [!TIP]
 >
