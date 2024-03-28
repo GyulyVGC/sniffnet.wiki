@@ -31,7 +31,7 @@ This file format potentially allows Sniffnet to execute hundreds of different IP
 
 ## Domain name
 
-Put in simple terms, this parameter can identify:
+Put in simple terms, the domain name can identify:
 
 - the **resource provided** by an host through the Internet (such as a website or an email service) in case of a **server** host
 - the **name of the host itself** in case of an **individual** host computer — this is typical for devices resident in the same local network we are monitoring
