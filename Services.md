@@ -6,7 +6,7 @@ The entries of this list are the services that were observed since the beginning
 
 But what's exactly a _service_? <br>
 A network service, also known as _upper layer protocol_ or _application layer protocol_, is to be intended as a standard defining the rules to carry a specific kind of information. <br>
-There are hundreds of different services, each one **serving a peculiar purpose**.
+There are hundreds of different services, each one used for a **peculiar purpose**.
 
 **Sniffnet supports more than 6000 services, including upper layer protocols, trojans, and worms**.
 
