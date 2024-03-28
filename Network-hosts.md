@@ -56,3 +56,8 @@ Now that you have a more solid background about what a network host is, you shou
 > [!TIP]
 >
 > By default hosts are sorted according to **most recent** timestamp they were last seen, but you can decide to change their order by clicking on the _double arrows_ icon; in this way, you can set the hosts to be ordered according to **most or least amount of data exchanged**.
+
+> [!TIP]
+>
+> You can also tag as favourites the hosts you are most interested in: you can do it by clicking on the _star_ icon of the corresponding entry. <br>
+> The reasons why marking a host as favourite can be useful are discussed later (in the [Traffic inspection](https://github.com/GyulyVGC/sniffnet/wiki/Traffic-inspection) and [Notifications](https://github.com/GyulyVGC/sniffnet/wiki/Notifications) sections). 
