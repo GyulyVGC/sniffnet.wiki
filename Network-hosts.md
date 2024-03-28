@@ -59,5 +59,5 @@ Now that you have a more solid background about what a network host is, you shou
 
 > [!TIP]
 >
-> You can also tag as favourites the hosts you are most interested in: you can do it by clicking on the _star_ icon of the corresponding entry. <br>
+> You can also tag as **favourites** the hosts you are most interested in: you can do it by clicking on the _star_ icon of the corresponding entry. <br>
 > The reasons why marking a host as favourite can be useful will be discussed later (in the [Traffic inspection](https://github.com/GyulyVGC/sniffnet/wiki/Traffic-inspection) and [Notifications](https://github.com/GyulyVGC/sniffnet/wiki/Notifications) sections). 
