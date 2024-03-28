@@ -10,10 +10,14 @@ There are hundreds of different services, each one **serving a peculiar purpose*
 
 In the following are reported **some examples** of the most common services with the respective function.
 
-| Service      | Function                                                           |
-|--------------|--------------------------------------------------------------------|
-| HTTP         | Documents transmission for the World Wide Web                      |
-| DNS          | Translates human readable domain names into numerical IP addresses |
-| SSH          | Secure remote login and file transfer                              |
-| DHCP         | Automatic IP addresses assignment for devices part of a network    |
-| IMAP         | Standard to retrieve email messages from a mail server             |
+<div align="center">
+
+| Service      | Function                                                     |
+|--------------|--------------------------------------------------------------|
+| HTTP         | Documents transmission for the World Wide Web                |
+| DNS          | Conversion of human readable domain names into IP addresses  |
+| SSH          | Secure remote login and file transfer                        |
+| DHCP         | Automatic IP address assignment to devices part of a network |
+| IMAP         | Retrieval of email messages from a mail server               |
+
+</div>
