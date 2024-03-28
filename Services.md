@@ -24,14 +24,18 @@ In the following are reported **some examples** of the most common services with
 
 **Sniffnet supports more than 6000 services, including upper layer protocols, trojans, and worms**.
 
+> [!TIP]
+>
+> Having a look at the services involved will immediately give you an idea about the **nature of your Internet traffic**.
+
 Network services are inferred from the transport protocol and port number,
 following the convention maintained by [IANA](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml).
+
+Sniffnet's list of services is generated from [Nmap's service collection](https://nmap.org/book/nmap-services.html)
+and is available in the file [`services.txt`](https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/services.txt).
 
 > [!WARNING]
 >
 > The Internet Assigned Numbers Authority (IANA) is responsible for maintaining
 > the official assignments of port numbers for specific uses. <br>
 > Remember that this a **convention**, not a strict rule: many unofficial uses of well-known port numbers occur in practice.
-
-Sniffnet's list of services is generated from [Nmap's service collection](https://nmap.org/book/nmap-services.html)
-and is available in the file [`services.txt`](https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/services.txt).
