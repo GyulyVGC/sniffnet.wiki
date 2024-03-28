@@ -8,6 +8,8 @@ But what's exactly a _service_? <br>
 A network service, also known as _upper layer service_ or _application layer protocol_, is to be intended as a **protocol carrying a specific kind of information**. <br>
 There are hundreds of different services, each one **serving a peculiar purpose**.
 
+**Sniffnet supports more than 6000 services, including upper layer protocols, trojans, and worms**.
+
 In the following are reported **some examples** of the most common services with the respective function.
 
 <div align="center">
@@ -21,8 +23,6 @@ In the following are reported **some examples** of the most common services with
 | IMAP         | Retrieval of email messages from a mail server                |
 
 </div>
-
-**Sniffnet supports more than 6000 services, including upper layer protocols, trojans, and worms**.
 
 > [!TIP]
 >
