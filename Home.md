@@ -5,7 +5,7 @@
 ***
 
 <div align="center">
-<img width="450px" src="https://github.com/GyulyVGC/sniffnet/assets/100347457/5f75d364-54d6-4ccb-93be-1160471c5173"/>
+<img width="450px" src="https://github.com/GyulyVGC/sniffnet/assets/100347457/962acb7f-0cb1-4a96-ac61-667a9ce4b4e4"/>
 
 **_Welcome to the Sniffnet Wiki!_**
 </div>
