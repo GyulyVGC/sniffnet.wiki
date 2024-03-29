@@ -1,5 +1,5 @@
 Are you ready to start using Sniffnet? <br>
-First of all we have to make sure your environment is correctly setup — no worries, this will take at most 5 minutes.
+First of all we have to make sure your environment is correctly set up — no worries, this will take at most 5 minutes.
 
 Depending on your operating system, you may need to install some dependencies to run the application:
 
@@ -45,7 +45,7 @@ Depending on your operating system, you may need to install some dependencies to
 sudo setcap cap_net_raw,cap_net_admin=eip <your/Sniffnet/executable/path>
 ```
 
-  Alternatively you can run the app with sudo privileges:
+  Alternatively, you can run the app with sudo privileges:
 
 ```sh
 sudo sniffnet
@@ -59,6 +59,6 @@ sudo sniffnet
   <summary>MacOS dependencies&emsp;<img alt="" src="https://user-images.githubusercontent.com/100347457/193474398-7637e269-3e92-44bc-87c0-8ea18ca95693.png" width="35px"/></summary>
 
   MacOS natively has all the dependencies you need to build and run Sniffnet! <br>
-  However, remember to run the app with administrator privileges: this is needed to analyse the activity of your network device.
+  However, remember to run the app with administrator privileges: this is needed to analyze the activity of your network device.
 
 </details>

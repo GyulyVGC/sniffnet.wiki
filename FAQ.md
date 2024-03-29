@@ -18,7 +18,7 @@ This page collects some of the most **common questions** about Sniffnet, divided
 - Does Sniffnet support ICMP traffic?
 - Can Sniffnet be used as a firewall?
 - Can I use Sniffnet to see which applications/processes are generating network traffic?
-- Can I inspect packets payloads with Sniffnet?
+- Can I inspect packet payloads with Sniffnet?
 - Can Sniffnet be used to monitor a remote host?
 
 ***

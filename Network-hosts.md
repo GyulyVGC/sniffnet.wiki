@@ -20,7 +20,7 @@ These 3 parameters, in the order, are displayed for each of the hosts, and are b
 <img width="70%" src="img/clip_country.png">
 </div>
 
-The geolocation of an host has **country-wide granularity** and is represented by the corresponding **flag**. <br>
+The geolocation of a host has **country-wide granularity** and is represented by the corresponding **flag**. <br>
 Hovering over the flag will display the country code, in case you are having troubles to recognise it.
 
 The geographical location is **based on the host IP address**, and it's retrieved performing a lookup against an [MMDB](https://maxmind.github.io/MaxMind-DB/) database natively integrated in Sniffnet.
@@ -46,7 +46,7 @@ Put in simple terms, the domain name can identify:
 - the **resource provided** by a host through the Internet (such as a website or an email service) in case of a **server** host
 - the **name of the host itself** in case of an **individual** host computer — this is typical for devices resident in the same local network we are monitoring
 
-Domain names are determined performing **reverse DNS resolutions** (rDNS), that are querying techniques to obtain a name starting from an IP address. <br>
+Domain names are determined by performing **reverse DNS resolutions** (rDNS), that are querying techniques to obtain a name starting from an IP address. <br>
 In the event a rDNS fails, the IP address itself will be used as domain name for the corresponding host.
 
 ## Autonomous System Name
@@ -57,7 +57,7 @@ In the event a rDNS fails, the IP address itself will be used as domain name for
 
 An **Autonomous System** (AS) is an **administrative entity** that has control over a very large network or group of networks characterised by a common routing policy. 
 
-Typically Autonomous System Names (ASN) are written all caps, and they are retrieved by Sniffnet via MMDB lookups, in a similar way to what already discussed for geographical locations.
+Typically Autonomous System Names (ASN) are written all caps, and they are retrieved by Sniffnet via MMDB lookups, in a similar way to what was already discussed for geographical locations.
 
 ***
 
@@ -65,11 +65,11 @@ Now that you have a more solid background about what a network host is, you shou
 
 > [!NOTE]
 >
-> As you may have already noticed, for each hosts it's also reported an horizontal row whose length is directly proportional to the **amount of data exchanged** by the host, and whose colours represent the traffic **direction** (incoming or outgoing).
+> As you may have already noticed, for each host it's also reported a horizontal row whose length is directly proportional to the **amount of data exchanged** by the host, and whose colours represent the traffic **direction** (incoming or outgoing).
 
 > [!TIP]
 >
-> By default hosts are sorted according to **most recent** timestamp they were last seen, but you can decide to change their order by clicking on the _double arrows_ icon; in this way, you can set the hosts to be ordered according to **most or least amount of data exchanged**.
+> By default, hosts are sorted according to **most recent** timestamp they were last seen, but you can decide to change their order by clicking on the _double arrows_ icon; in this way, you can set the hosts to be ordered according to **most or least amount of data exchanged**.
 
 > [!TIP]
 >

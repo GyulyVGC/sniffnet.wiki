@@ -20,7 +20,7 @@ You can easily do that by following the next steps:
 ***
 
 > [!WARNING]
-> If you decide to download Sniffnet in an alternative way (e.g., from [Homebrew](https://github.com/Homebrew/homebrew-core/pkgs/container/core%2Fsniffnet)) remember that you'll have to launch the app with administrator privileges (via `sudo`) in order to correctly monitor your network adapters.
+> If you decide to download Sniffnet in an alternative way (e.g., from [Homebrew](https://github.com/Homebrew/homebrew-core/pkgs/container/core%2Fsniffnet)) remember that you'll have to launch the app with administrator privileges (via `sudo`) to correctly monitor your network adapters.
 
 
  

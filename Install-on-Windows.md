@@ -7,7 +7,7 @@ You can easily do that by following the next steps:
 2. open the downloaded file, allowing its execution by selecting `Keep anyway`
 <p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/0710f8b6-6ee1-4ec2-9a5f-6c80425fcde6"/></p>
 
-3. follow the instructions on screen that will guide you during Sniffnet installation
+3. follow the instructions on the screen that will guide you during Sniffnet installation
 
 4. in the last page of the installer, in case you don't have Npcap installed on your system yet, click on the box `Open Npcap website` and then `Finish`; this will redirect you to the [Npcap installer download page](https://npcap.com/#download)
 <p align="center"><img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/faed5904-b588-4206-9429-a4d28063918b"/></p>
