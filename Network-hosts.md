@@ -1,6 +1,8 @@
 The bottom portion of the _Overview_ page features interesting details about the **network hosts** your machine is exchanging data with.
 
-[pic]
+<div align="center">
+<img width="70%" src="img/clip_hosts.png">
+</div>
 
 A **bunch of information** can be obtained by carefully examining this section, and this is the reason why I think it's necessary to dedicate a whole Wiki page to this aspect.
 
@@ -13,6 +15,10 @@ A network host is intended as an entity participating in a data exchange with th
 These 3 parameters, in the order, are displayed for each of the hosts, and are better described in the following. <br>
 
 ## Geographical location
+
+<div align="center">
+<img width="70%" src="img/clip_country.png">
+</div>
 
 The geolocation of an host has **country-wide granularity** and is represented by the corresponding **flag**. <br>
 Hovering over the flag will display the country code, in case you are having troubles to recognise it.
@@ -31,15 +37,23 @@ This file format potentially allows Sniffnet to execute hundreds of different IP
 
 ## Domain name
 
+<div align="center">
+<img width="70%" src="img/clip_domain.png">
+</div>
+
 Put in simple terms, the domain name can identify:
 
-- the **resource provided** by an host through the Internet (such as a website or an email service) in case of a **server** host
+- the **resource provided** by a host through the Internet (such as a website or an email service) in case of a **server** host
 - the **name of the host itself** in case of an **individual** host computer — this is typical for devices resident in the same local network we are monitoring
 
 Domain names are determined performing **reverse DNS resolutions** (rDNS), that are querying techniques to obtain a name starting from an IP address. <br>
 In the event a rDNS fails, the IP address itself will be used as domain name for the corresponding host.
 
 ## Autonomous System Name
+
+<div align="center">
+<img width="70%" src="img/clip_asn.png">
+</div>
 
 An **Autonomous System** (AS) is an **administrative entity** that has control over a very large network or group of networks characterised by a common routing policy. 
 

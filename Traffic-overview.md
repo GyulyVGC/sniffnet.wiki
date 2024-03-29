@@ -3,7 +3,9 @@ After having configured the options discussed in the previous section, everythin
 As soon as your machine will exchange any network data, you'll be able to see several real-time statistics in the the _Overview_ page of the app. <br>
 As the name suggests, this page provides an high-level overview of your traffic in the form of an **insightful dashboard of your Internet activity**.
 
-[pic]
+<div align="center">
+<img width="70%" src="img/overview_page.png">
+</div>
 
 The most prominent section of the page is a **live chart** depicting the **traffic rate** relative to the latest 30 seconds of analysis:
 
@@ -14,7 +16,9 @@ The chart is updated once per second to always display the most recent activity,
 
 Moving away from the chart, we notice that the **top left portion of the page** includes a section providing other useful information — let's examine it a little deeper.
 
-[pic]
+<div align="center">
+<img width="30%" src="img/info_col.png">
+</div>
 
 Starting from the top left, we can find details about the **network adapter** monitored: this is the same device that was previously selected for inspection in the initial page of the application. <br>
 In addition to the name of the device it's reported its **link type**, that defines the kind of link-layer protocol used by the adapter.<br>

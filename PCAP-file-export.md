@@ -3,7 +3,9 @@ This special format is **widely adopted** among network monitoring tools and is 
 
 You can easily configure whether to export a capture file in the initial page of the app.
 
-[pic]
+<div align="center">
+<img width="70%" src="img/clip_export_pcap.png">
+</div>
 
 By default this functionality is not active, but you can enable it by clicking on the dedicated checkbox.
 
