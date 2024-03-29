@@ -1,7 +1,9 @@
 By default all the traffic will be monitored by the application, but you may be interested in setting some **constraints** to limit the inspection to a particular kind of traffic. <br>
 For this reason, you can optionally **apply filters** on the data analysed and displayed by Sniffnet: this is done in the top right section of the application initial page.
 
-[pic]
+<div align="center">
+<img width="70%" src="https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/repository/wiki/clip_filters.png">
+</div>
 
 You can selectively configure **different types of filter**:
 - [IP version](#ip-version)
