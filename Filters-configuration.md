@@ -2,7 +2,7 @@ By default, all the traffic will be monitored by the application, but you may be
 For this reason, you can optionally **apply filters** on the data analysed and displayed by Sniffnet: this is done in the top right section of the application initial page.
 
 <div align="center">
-<img width="70%" src="img/clip_filters.png">
+<img width="80%" src="img/clip_filters.png">
 </div>
 
 You can selectively configure **different types of filter**:

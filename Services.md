@@ -1,7 +1,7 @@
 The last portion of _Overview_ page we still have to discuss features a list of **network services**.
 
 <div align="center">
-<img width="70%" src="img/clip_services.png">
+<img width="80%" src="img/clip_services.png">
 </div>
 
 The entries of this list are the services that were observed since the beginning of the analysis. <br>

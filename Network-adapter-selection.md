@@ -4,7 +4,7 @@ Sniffnet's initial page displays different options to **configure the network tr
 The first option we focus on is the **selection of the network adapter**, visible in the left portion of the page.
 
 <div align="center">
-<img width="70%" src="img/clip_adapter.png">
+<img width="80%" src="img/clip_adapter.png">
 </div>
 
 There you can find a scrollable column containing the **list of all the available network adapters** on your machine. <br>
