@@ -10,7 +10,7 @@ You can easily configure whether to export a capture file in the initial page of
 By default this functionality is not active, but you can enable it by clicking on the dedicated checkbox.
 
 <div align="center">
-<img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/b1ffd337-e959-4efd-b7eb-5799aa299e3a">
+<img width="70%" src="img/export_pcap.png">
 </div>
 
 You can **customise the output path** of the file by setting a file name (default: `sniffnet.pcap`) and picking a target directory (defaults to your home directory). <br>

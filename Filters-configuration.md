@@ -46,14 +46,14 @@ A range is defined as its lower and upper bounds separated by a _dash_ character
 For **example**, the following picture reports a filter accepting only network packets that have source or destination address in the range `192.168.1.x` or equal to `8.8.8.8`.
 
 <div align="center">
-<img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/8d03cd37-3655-4259-9809-431fc637510b">
+<img src="img/filter_address.png">
 </div>
 
 The value you input is **validated in real-time**, so that you immediately know whether the specified filter is valid or not. <br>
 In case of invalid filter definitions, the border of the text input will become red and you won't be able to start monitoring traffic.
 
 <div align="center">
-<img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/a4bf1dea-fba0-425b-a422-2d59f89c100e">
+<img src="img/filter_address_wrong.png">
 </div>
 
 By default, all the IPv4 and all the IPv6 addresses are set to be subject of analysis.
@@ -68,7 +68,7 @@ Similarly to the address filter, also the port filter is highly customisable and
 For **example**, the following picture reports a filter accepting only network packets that have source or destination port in the range `0-1024` or equal to `19220` or `62078`.
 
 <div align="center">
-<img src="https://github.com/GyulyVGC/sniffnet/assets/100347457/f2233891-794e-444f-9db0-6515eb85c98f">
+<img src="img/filter_port.png">
 </div>
 
 Also in this case the value you input is real-time validated and by default all the ports are set to be subject of analysis.
