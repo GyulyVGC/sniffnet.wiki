@@ -23,7 +23,7 @@ The Sniffnet Wiki wants to address this concern.
 
 For your convenience, the wiki is divided into **different sections**, each one targeting specific aspects of the application:
 
-- [**_Getting started_**](https://github.com/GyulyVGC/sniffnet/wiki/Getting-started): the first section wants to guide new users through the installation of the app; accurate directions are provided based on the target operating system
+- [**_Getting started_**](Getting-started.md): the first section wants to guide new users through the installation of the app; accurate directions are provided based on the target operating system
 
 - [**_Set up the analysis_**](https://github.com/GyulyVGC/sniffnet/wiki/Set-up-the-analysis): it provides instructions and tips to properly start a new network traffic capture
 
