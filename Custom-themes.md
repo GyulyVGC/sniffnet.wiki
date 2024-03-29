@@ -22,7 +22,7 @@ which contains sample TOML files with additional themes.
 
 > [!TIP]
 > 
-> All colors are in RGB/RGBA hexadecimal format. <br>
+> All colors are in RGB or RGBA hexadecimal format. <br>
 > You can use tools like [this](https://www.w3schools.com/colors/colors_picker.asp) to find the hexadecimal code of a color.
 
 Once you have created your TOML file, you can use it in Sniffnet 
@@ -30,7 +30,7 @@ by specifying its path in the application's settings, at the bottom of the _Styl
 
 [pic]
 
-The TOML file is validated, and if everything's correct,
+The TOML file is validated and, if everything's correct,
 the theme will be immediately applied to the graphical interface.
 
 [pic]
