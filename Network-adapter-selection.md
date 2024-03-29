@@ -3,7 +3,9 @@ After having installed the application, you're finally ready to use it!
 Sniffnet's initial page displays different options to **configure the network traffic analysis** before actually starting to capture data. <br>
 The first option we focus on is the **selection of the network adapter**, visible in the left portion of the page.
 
-[pic]
+<div align="center">
+<img width="70%" src="https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/repository/wiki/clip_adapter.png">
+</div>
 
 There you can find a scrollable column containing the **list of all the available network adapters** on your machine. <br>
 This list is **dynamically kept up to date**: this means that if you disconnect one of the adapters or bring up a new one, the relative changes will be reflected here.
