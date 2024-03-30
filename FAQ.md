@@ -127,7 +127,7 @@ This page collects some of the most **common questions** about Sniffnet, divided
 <summary><i>Is a Flatpak or AppImage of Sniffnet available to install the app on Linux?</i></summary>
 
 > Sniffnet packages for Linux are only in available in `DEB` and `RPM` format. <br>
-> Help to create other kinds of Linux packages would be warmly appreciated (see [#252](https://github.com/GyulyVGC/sniffnet/issues/252)). <br>
+> Help to create other kinds of Linux packages is welcome and warmly appreciated (see [#252](https://github.com/GyulyVGC/sniffnet/issues/252)). <br>
 > Alternatively, you can [build Sniffnet from source](https://github.com/GyulyVGC/sniffnet/wiki/Build-from-source) or use the package manager of your distribution to install it (if available).
 
 </details>
