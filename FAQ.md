@@ -1,51 +1,163 @@
-> [!WARNING] 
-> This page is still under maintenance 🚧 
-
-***
-
 This page collects some of the most **common questions** about Sniffnet, divided by topic:
 - [Features and functionalities](#Features-and-functionalities)
 - [Usage problems](#Usage-problems)
 - [Platforms](#Platforms)
 
-***
 
-### Features and functionalities
+## Features and functionalities
 
-- What are the main differences between Sniffnet and Wireshark?
-- How many packets per second can Sniffnet handle?
-- Does Sniffnet support import and export of packet capture files?
-- Does Sniffnet support ICMP traffic?
-- Can Sniffnet be used as a firewall?
-- Can I use Sniffnet to see which applications/processes are generating network traffic?
-- Can I inspect packet payloads with Sniffnet?
-- Can Sniffnet be used to monitor a remote host?
+<details>
 
-***
+<summary><i>What are the main differences between Sniffnet and Wireshark?</i></summary>
 
-### Usage problems
+> Compared to Wireshark, Sniffnet is a **more lightweight and user-friendly** packet analyzer,
+> designed to be straightforward to use for both beginners and professionals. <br>
+> In terms of number of functionalities, **Wireshark is much richer**, being it developed by a large team of developers for more than 20 years. <br>
+> New features are constantly being added to Sniffnet, although its main focus will remain
+> on the **ease of use**: it includes the **key features** necessary to keep track of your traffic without introducing the complexity that characterises Wireshark and other network monitoring tools.
 
-- Country flags are shown as black rectangles, how can I fix the problem?
-- The graphical interface keeps glitching, how can I fix the problem?
-- When selecting the `Settings` -> `Style` tab Sniffnet crashes, how can I fix the problem?
-- Font size and application window are too large, how can I fix the problem?
-- Permission denied...
-- PCAP error...
+</details>
 
-***
 
-### Platforms
+<details>
+
+<summary><i>How many packets per second can Sniffnet handle?</i></summary>
+
+> The precise number of packets per second that Sniffnet can handle depends on the hardware and the operating system you are using. <br>
+> On an average machine, Sniffnet should be able to read and display more than **100k packets per second** smoothly. <br>
+> More information about this topic can be found in issue [#489](https://github.com/GyulyVGC/sniffnet/issues/489), 
+> where I plan to share more accurate benchmarks.
+
+</details>
+
+
+<details>
+
+<summary><i>Does Sniffnet support import and export of packet capture files?</i></summary>
+
+> Since version 1.3.0, Sniffnet supports **exporting** PCAP files. <br>
+> Importing PCAP files is not supported yet, but it is a planned feature (see [#283](https://github.com/GyulyVGC/sniffnet/issues/283)).
+
+</details>
+
+
+<details>
+
+<summary><i>Does Sniffnet support ICMP traffic?</i></summary>
+
+> Yes, since version 1.3.0 Sniffnet supports ICMP traffic. <br>
+> The specific types of ICMP messages exchanged by each network connection can be seen clicking 
+> on the respective entry of the table in the _Inspect_ tab.
+
+</details>
+
+
+<details>
+
+<summary><i>Can Sniffnet be used as a firewall?</i></summary>
+
+> This is not possible. Sniffnet currently doesn't allow you to block network traffic. <br>
+> The filters available in the initial page of the app 
+> are only relative to what the _interface displays_, not to what the _network adapter receives_.
+
+</details>
+
+
+<details>
+
+<summary><i>Can I use Sniffnet to see which applications/processes are generating network traffic?</i></summary>
+
+> Process identification is not supported yet, but it's a planned feature (see [#170](https://github.com/GyulyVGC/sniffnet/issues/170)).
+
+</details>
+
+
+<details>
+
+<summary><i>Can I inspect packet payloads with Sniffnet?</i></summary>
+
+> You cannot visualize the packets' payload in-app, but you can **export a packet capture file** with Sniffnet and then
+> open it with Wireshark to inspect the payloads if you need to.
+
+</details>
+
+
+<details>
+
+<summary><i>Can Sniffnet be used to monitor a remote host?</i></summary>
+
+> No, it can't. Sniffnet is designed to monitor the network traffic of the machine it is running on.
+
+</details>
+
+
+## Platforms
+
 
 <details>
 
 <summary><i>Can I use Sniffnet on the web?</i></summary>
 
-> Currently, Sniffnet is only available as a Desktop application, compatible with all the major operating systems.
->
-> Web support is planned (see [#57](https://github.com/GyulyVGC/sniffnet/issues/57)) but unluckily this is **not** a feature that will be implemented in the short term.
+> Currently, Sniffnet is only available as a **Desktop application**, compatible with all the major operating systems. <br>
+> Web support is planned (see [#57](https://github.com/GyulyVGC/sniffnet/issues/57)) but unluckily this is not a feature that will be implemented in the short term.
 
 </details>
 
-- Can I use Sniffnet on Windows 7?
-- Can I use Sniffnet on my mobile device?
-- Is a Flatpak or AppImage of Sniffnet available to install the app on Linux?
+
+<details>
+
+<summary><i>Can I use Sniffnet on Windows 7?</i></summary>
+
+> Yes, Sniffnet is compatible with Windows 7. <br>
+
+</details>
+
+
+<details>
+
+<summary><i>Can I use Sniffnet on my mobile device?</i></summary>
+
+> No, you can't. Sniffnet is not available for mobile devices, and mobile support is not planned.<br>
+
+</details>
+
+
+<details>
+
+<summary><i>Is a Flatpak or AppImage of Sniffnet available to install the app on Linux?</i></summary>
+
+> Sniffnet packages for Linux are only in available in `DEB` and `RPM` format. <br>
+> Help to create other kinds of Linux packages would be warmly appreciated (see [#252](https://github.com/GyulyVGC/sniffnet/issues/252)). <br>
+> Alternatively, you can [build Sniffnet from source](https://github.com/GyulyVGC/sniffnet/wiki/Build-from-source) or use the package manager of your distribution to install it (if available).
+
+</details>
+
+
+## Usage problems
+
+
+<details>
+
+<summary><i>Font size and application window are too large, how can I fix the problem?</i></summary>
+
+> Open the application's settings, go to the _General_ tab, and adjust the zoom value as needed.
+
+</details>
+
+
+<details>
+
+<summary><i>Country flags are shown as black rectangles, how can I fix the problem?</i></summary>
+
+> This and other graphical issues can be fixed by setting the `ICED_BACKEND` environment variable to `tiny-skia`.
+
+</details>
+
+
+<details>
+
+<summary><i>The graphical interface keeps glitching, how can I fix the problem?</i></summary>
+
+> This and other graphical issues can be fixed by setting the `ICED_BACKEND` environment variable to `tiny-skia`.
+
+</details>
