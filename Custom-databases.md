@@ -11,7 +11,7 @@ The databases embedded in the application are the **free version** of the [MaxMi
 but you can also use **your own MMDB files** in Sniffnet. <br>
 This could be useful in different scenarios:
 
-- you own the **commercial version** of such databases, which are overall more accurate
+- you own the **commercial version** of such databases, which is overall more accurate
 - you want to **frequently update** the databases, without waiting for a new version of Sniffnet
 - you want to use a **different database provider** for your analysis
 
@@ -26,7 +26,9 @@ This could be useful in different scenarios:
 To use your own MMDB files in Sniffnet, open the application settings and go to the _General_ tab. <br>
 There, you can find buttons to select the **IP to country** and **IP to ASN** databases you want to use.
 
-[pic]
+<div align="center">
+<img width="80%" src="img/custom_databases.png">
+</div>
 
 > [!NOTE]
 > 
