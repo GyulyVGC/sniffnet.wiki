@@ -1,7 +1,7 @@
 This page collects some of the most **common questions** about Sniffnet, divided by topic:
 - [Features and functionalities](#Features-and-functionalities)
-- [Usage problems](#Usage-problems)
 - [Platforms](#Platforms)
+- [Usage problems](#Usage-problems)
 
 
 ## Features and functionalities
