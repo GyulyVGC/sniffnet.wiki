@@ -24,7 +24,7 @@
 * [Notifications](https://github.com/GyulyVGC/sniffnet/wiki/Notifications)
 * [Thumbnail mode](https://github.com/GyulyVGC/sniffnet/wiki/Thumbnail-mode)
 
-### Advanced features 🚧
+### Advanced features
 * [Custom themes](https://github.com/GyulyVGC/sniffnet/wiki/Custom-themes)
 * [Custom databases](https://github.com/GyulyVGC/sniffnet/wiki/Custom-databases)
 * [Keyboard shortcuts](https://github.com/GyulyVGC/sniffnet/wiki/Keyboard-shortcuts)
