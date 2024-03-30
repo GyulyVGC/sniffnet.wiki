@@ -28,9 +28,13 @@ which contains sample TOML files with additional themes.
 Once you have created your TOML file, you can use it in Sniffnet 
 by specifying its path in the application's settings, at the bottom of the _Style_ tab.
 
-[pic]
+<div align="center">
+<img width="80%" src="img/custom_themes_1.png">
+</div>
 
 The TOML file is validated and, if everything's correct,
 the theme will be immediately applied to the graphical interface.
 
-[pic]
+<div align="center">
+<img width="80%" src="img/custom_themes_2.png">
+</div>
