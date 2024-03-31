@@ -1,0 +1,34 @@
+Sniffnet allows configuring **custom notifications** to warn you about specific network events. <br>
+You can set up notifications from the _Notifications_ tab of the application's settings.
+
+<div align="center">
+<img width="80%" src="img/settings_notifications.png">
+</div>
+
+By default, all notifications are disabled. <br>
+You can decide to enable notifications for the following events:
+- **packet threshold exceeded**
+- **byte threshold exceeded**
+- **new data received from a favorite host**
+
+For each of these events, you can choose an **alert sound** to play when a notification is received
+and, in case of the first two events, you can specify a **custom threshold value** to trigger the notification.
+
+> [!NOTE]
+> 
+> Threshold values are referred to amounts of data exchanged **each second**, comprehending both incoming and outgoing traffic.
+
+> [!TIP]
+> 
+> In case you prefer to receive alerts that don't emit any sound, you can set to null the application's volume via the dedicated slider,
+> or you can disable sounds for specific notification kinds.
+
+The notifications received during a monitoring session are visible in the _Notifications_ page of the app.
+
+<div align="center">
+<img width="80%" src="img/notifications_page.png">
+</div>
+
+Events are listed from the **most recent** to the oldest,
+and each notification includes details about the timestamp of occurrence, the type of event,
+and other information depending on the specific event.
