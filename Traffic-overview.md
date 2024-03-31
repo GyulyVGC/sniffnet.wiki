@@ -4,7 +4,7 @@ As soon as your machine exchanges any network data, you'll be able to see severa
 As the name suggests, this page provides a high-level overview of your traffic in the form of an **insightful dashboard of your Internet activity**.
 
 <div align="center">
-<img width="80%" src="img/overview_page.png">
+<img alt="" width="80%" src="img/overview_page.png">
 </div>
 
 The most prominent section of the page is a **live chart** depicting the **traffic rate** relative to the latest 30 seconds of analysis:
@@ -17,7 +17,7 @@ The chart is updated once per second to always display the most recent activity,
 Moving away from the chart, we notice that the **top left portion of the page** includes a section providing other useful information — let's examine it a little deeper.
 
 <div align="center">
-<img width="40%" src="img/info_col.png">
+<img alt="" width="40%" src="img/info_col.png">
 </div>
 
 Starting from the top left, we can find details about the **network adapter** monitored: this is the same device previously selected for inspection in the initial page of the application. <br>

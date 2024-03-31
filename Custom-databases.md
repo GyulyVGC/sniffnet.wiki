@@ -12,7 +12,7 @@ but you can also use **your own MMDB files** in Sniffnet. <br>
 This could be useful in different scenarios:
 
 - you own the **commercial version** of such databases, which is overall more accurate
-- you want to **frequently update** the databases, without waiting for a new version of Sniffnet
+- you want to **frequently update** the databases without waiting for a new version of Sniffnet
 - you want to use a **different database provider** for your analysis
 
 > [!TIP]
@@ -27,7 +27,7 @@ To use your own MMDB files in Sniffnet, open the application settings and go to 
 There, you can find buttons to select the **IP to country** and **IP to ASN** databases you want to use.
 
 <div align="center">
-<img width="80%" src="img/custom_databases.png">
+<img alt="" width="80%" src="img/custom_databases.png">
 </div>
 
 > [!NOTE]

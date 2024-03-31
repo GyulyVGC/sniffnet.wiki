@@ -4,7 +4,7 @@ let's talk about how you can use it to **inspect** each of your **connections** 
 The _Inspect_ page of the app allows you to gain **more fine-grained insights** about the network traffic you're monitoring.
 
 <div align="center">
-<img width="80%" src="img/inspect_page.png">
+<img alt="" width="80%" src="img/inspect_page.png">
 </div>
 
 Before diving into the functionalities of this page,
@@ -25,7 +25,7 @@ The upper portion of the page includes a set of **filters** to limit the connect
 based on the attributes of the **remote network host** involved in the communication.
 
 <div align="center">
-<img width="60%" src="img/filter_by_host.png">
+<img alt="" width="60%" src="img/filter_by_host.png">
 </div>
 
 You should be familiar with the fields of this section, as they were previously discussed in the [Network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts) Wiki page.
@@ -38,7 +38,7 @@ You should be familiar with the fields of this section, as they were previously 
 The **table** right below shows a list of all the network connections observed during the monitoring session.
 
 <div align="center">
-<img width="80%" src="img/inspect_table.png">
+<img alt="" width="80%" src="img/inspect_table.png">
 </div>
 
 The table header not only includes the respective column names, but also provides:
@@ -59,5 +59,5 @@ By clicking on each of the table rows, you can obtain more details about the spe
 - **ICMP message types**, in case of ICMP connections
 
 <div align="center">
-<img width="80%" src="img/connection_details_page.png">
+<img alt="" width="80%" src="img/connection_details_page.png">
 </div>

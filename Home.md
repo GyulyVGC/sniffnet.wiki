@@ -1,5 +1,5 @@
 <div align="center">
-<img width="450px" src="img/wikilogo.svg"/>
+<img alt="" width="450px" src="img/wikilogo.svg"/>
 
 **_Welcome to the Sniffnet Wiki!_**
 </div>

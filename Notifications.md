@@ -2,7 +2,7 @@ Sniffnet allows configuring **custom notifications** to warn you about specific 
 You can set up notifications from the _Notifications_ tab of the application's settings.
 
 <div align="center">
-<img width="80%" src="img/settings_notifications.png">
+<img alt="" width="80%" src="img/settings_notifications.png">
 </div>
 
 By default, all notifications are disabled. <br>
@@ -26,7 +26,7 @@ and, in case of the first two events, you can specify a **custom threshold value
 The notifications received during a monitoring session are visible in the _Notifications_ page of the app.
 
 <div align="center">
-<img width="80%" src="img/notifications_page.png">
+<img alt="" width="80%" src="img/notifications_page.png">
 </div>
 
 Events are listed from the **most recent** to the oldest,

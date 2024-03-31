@@ -2,7 +2,7 @@ By default, all the traffic will be monitored by the application, but you may be
 For this reason, you can optionally **apply filters** on the data analysed and displayed by Sniffnet: this is done in the top right section of the application initial page.
 
 <div align="center">
-<img width="80%" src="img/clip_filters.png">
+<img alt="" width="80%" src="img/clip_filters.png">
 </div>
 
 You can selectively configure **different types of filter**:
@@ -46,14 +46,14 @@ A range is defined as its lower and upper bounds separated by a _dash_ character
 For **example**, the following picture reports a filter accepting only network packets that have source or destination address in the range `192.168.1.x` or equal to `8.8.8.8`.
 
 <div align="center">
-<img src="img/filter_address.png">
+<img alt="" src="img/filter_address.png">
 </div>
 
 The value you input is **validated in real-time**, so that you immediately know whether the specified filter is valid or not. <br>
 In case of invalid filter definitions, the border of the text input will become red, and you won't be able to start monitoring traffic.
 
 <div align="center">
-<img src="img/filter_address_wrong.png">
+<img alt="" src="img/filter_address_wrong.png">
 </div>
 
 By default, all the IPv4 and all the IPv6 addresses are set to be subject of analysis.
@@ -68,7 +68,7 @@ Similarly to the address filter, also the port filter is highly customisable and
 For **example**, the following picture reports a filter accepting only network packets that have source or destination port in the range `0-1024` or equal to `19220` or `62078`.
 
 <div align="center">
-<img src="img/filter_port.png">
+<img alt="" src="img/filter_port.png">
 </div>
 
 The value you input is real-time validated, and by default, all the ports are set to be subject of analysis.
