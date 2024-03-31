@@ -9,7 +9,7 @@ The _Inspect_ page of the app allows you to gain **more fine-grained insights** 
 
 Before diving into the functionalities of this page,
 it's important to understand that the information reported here is relative to each **network connection**. <br>
-A network connection is a **pair of hosts** exchanging data, and it's characterized by the following attributes:
+A network connection consists of a **pair of hosts** exchanging data, and it's characterized by the following attributes:
 
 - **source IP address**: the IP address of the host sending data
 - **source port**: the port number used by the source host
