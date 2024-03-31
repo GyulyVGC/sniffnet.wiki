@@ -1,0 +1,18 @@
+Sniffnet provides valuable insights about your network traffic, but sometimes you just can't
+dedicate a whole screen to the application. <br>
+In such cases, you can switch the view to **thumbnail mode** by clicking on the dedicated icon the app's header.
+
+<div align="center">
+<img width="80%" src="img/clip_thumbnail_icon.png">
+</div>
+
+_Thumbnail mode_ is a **compact view** of the app that can be moved to any corner of the screen, allowing you to keep an eye on your traffic while performing other tasks. <br>
+
+<div align="center">
+<img width="80%" src="img/thumbnail.png">
+</div>
+
+The thumbnail includes a **live chart** of the traffic rate, similar to the one present in the _Overview_ page,
+and some of the most recently observed **network hosts** and **services**. <br>
+You'll continue **receiving notifications** even in thumbnail mode, and a badge will appear to signal the number of unread notifications. <br>
+You can switch back to the **full view** at any time by clicking on the _expand_ icon in the thumbnail's header.
