@@ -1,6 +1,6 @@
 Sniffnet provides valuable insights about your network traffic, but sometimes you just can't
 dedicate a whole screen to the application. <br>
-In such cases, you can switch the view to **thumbnail mode** by clicking on the dedicated icon the app's header.
+In such cases, you can switch the view to **thumbnail mode** by clicking on the dedicated icon in the app's header.
 
 <div align="center">
 <img width="80%" src="img/clip_thumbnail_icon.png">
