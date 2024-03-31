@@ -32,3 +32,8 @@ The notifications received during a monitoring session are visible in the _Notif
 Events are listed from the **most recent** to the oldest,
 and each notification includes details about the timestamp of occurrence, the type of event,
 and other information depending on the specific event.
+
+> [!TIP]
+> 
+> Enabling notifications is particularly useful when paired with a **custom filters** configuration,
+> as you can set up alerts for specific network conditions that you want to monitor closely.
