@@ -16,7 +16,7 @@
 * [Filters configuration](https://github.com/GyulyVGC/sniffnet/wiki/Filters-configuration)
 * [PCAP file export](https://github.com/GyulyVGC/sniffnet/wiki/PCAP-file-export)
 
-### Internet traffic monitoring 🚧
+### Internet traffic monitoring
 * [Traffic overview](https://github.com/GyulyVGC/sniffnet/wiki/Traffic-overview)
 * [Network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts)
 * [Services](https://github.com/GyulyVGC/sniffnet/wiki/Services)
