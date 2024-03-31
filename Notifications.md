@@ -30,7 +30,7 @@ The notifications received during a monitoring session are visible in the _Notif
 </div>
 
 Events are listed from the **most recent** to the oldest,
-and each notification includes details about the timestamp of occurrence, the type of event,
+and each notification includes details about the type of event, the timestamp of occurrence,
 and other information depending on the specific event.
 
 > [!TIP]
