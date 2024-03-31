@@ -1,9 +1,3 @@
-> [!WARNING]
-> ### 🚧 This space is under maintenance and will be used to host a user manual of the application
-> The completion of the wiki is expected to be coincident with the release of Sniffnet v1.3.0
-
-***
-
 <div align="center">
 <img width="450px" src="img/wikilogo.svg"/>
 
