@@ -14,5 +14,6 @@ _Thumbnail mode_ is a **compact view** of the app that can be moved to any corne
 
 The thumbnail includes a **live chart** of the traffic rate, similar to the one present in the _Overview_ page,
 and some of the most recently observed **network hosts** and **services**. <br>
-You'll continue **receiving notifications** even in thumbnail mode, and a badge will appear to signal the number of unread notifications. <br>
+You'll continue **receiving notifications** even in thumbnail mode, and a badge will appear to signal the number of unread notifications.
+
 You can switch back to the **full view** at any time by clicking on the _expand_ icon in the thumbnail's header.
