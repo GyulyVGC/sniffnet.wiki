@@ -35,5 +35,5 @@ and other information depending on the specific event.
 
 > [!TIP]
 > 
-> Enabling notifications is particularly useful when paired with a **custom filters** configuration,
+> Enabling notifications is particularly useful when paired with a custom [filters configuration](https://github.com/GyulyVGC/sniffnet/wiki/Filters-configuration),
 > as you can set up alerts for specific network conditions that you want to monitor closely.
