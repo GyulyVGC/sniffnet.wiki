@@ -15,6 +15,8 @@ This could be useful in different scenarios:
 - you want to **frequently update** the databases without waiting for a new version of Sniffnet
 - you want to use a **different database provider** for your analysis
 
+<!---
+
 > [!TIP]
 > 
 > A really valuable provider of MMDB files is [**IPinfo**](https://ipinfo.io),
@@ -22,6 +24,8 @@ This could be useful in different scenarios:
 > 
 > The reason why Sniffnet doesn't natively use IPinfo is that their databases are bigger in size,
 > but I definitely recommend using them if you're looking for **top-quality data**.
+
+-->
 
 To use your own MMDB files in Sniffnet, open the application settings and go to the _General_ tab. <br>
 There, you can find buttons to select the **IP to country** and **IP to ASN** databases you want to use.
