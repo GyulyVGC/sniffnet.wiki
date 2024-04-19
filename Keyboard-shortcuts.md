@@ -19,6 +19,7 @@ The currently **available hotkeys** are reported in the following table.
 | Open settings                                           | <kbd>ctrl</kbd>+<kbd>,</kbd>                                                    |
 | Interrupt the ongoing analysis                          | <kbd>ctrl</kbd>+<kbd>backspace</kbd>                                            |
 | Clear all notifications                                 | <kbd>ctrl</kbd>+<kbd>D</kbd>                                                    |
+| Toggle thumbnail mode                                   | <kbd>ctrl</kbd>+<kbd>T</kbd>                                                    |
 | Start the analysis and confirm modal actions            | <kbd>enter</kbd>                                                                |
 | Close settings and modal popups                         | <kbd>esc</kbd>                                                                  |
 | Switch from a tab to the next (or previous) one         | <kbd>tab</kbd> (or <kbd>shift</kbd>+<kbd>tab</kbd>)                             |
