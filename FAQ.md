@@ -43,6 +43,16 @@ This page collects some of the most **common questions** about Sniffnet, divided
 
 <details>
 
+<summary><I>Does Sniffnet still produce the textual report file?</i></summary>
+
+> Since version 1.3.0, Sniffnet doesn't produce anymore the textual report file that characterised previous versions of the app. <br>
+> Instead, now Sniffnet allows exporting files in PCAP format, a popular and standardised format for network captures which makes it easier to parse, read, and interpret traffic data.
+
+</details>
+
+
+<details>
+
 <summary><i>Does Sniffnet support ICMP traffic?</i></summary>
 
 > Yes, since version 1.3.0 Sniffnet supports ICMP traffic. <br>
