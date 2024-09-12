@@ -46,7 +46,8 @@ This page collects some of the most **common questions** about Sniffnet, divided
 <summary><I>Does Sniffnet still produce the textual report file?</i></summary>
 
 > Since version 1.3.0, Sniffnet doesn't produce anymore the textual report file that characterised previous versions of the app. <br>
-> Instead, now Sniffnet allows exporting files in PCAP format, a popular and standardised format for network captures which makes it easier to parse, read, and interpret traffic data.
+> Instead, now Sniffnet allows exporting files in PCAP format, a popular and standardised format for network captures which makes it easier to parse, read, and interpret traffic data. <br>
+> Moreover, an interactive version of the old textual report is now included the _Inspect_ page of the app, where you can sort and filter it according to various criteria.
 
 </details>
 
