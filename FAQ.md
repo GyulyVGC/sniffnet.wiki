@@ -119,7 +119,8 @@ This page collects some of the most **common questions** about Sniffnet, divided
 
 <summary><i>Can I use Sniffnet on Windows 7?</i></summary>
 
-> Yes, Sniffnet is compatible with Windows 7. <br>
+> Windows 7 and Windows 8 no longer receive security updates or support from Microsoft. <br>
+> Sniffnet is not tested on these operating systems, and it's not guaranteed to work correctly. <br>
 
 </details>
 
