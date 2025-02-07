@@ -10,7 +10,7 @@ Sniffnet supports the following command line arguments:
 
 | Short form    | Long form            | Description                                                                                                     |
 |---------------|----------------------|-----------------------------------------------------------------------------------------------------------------|
-| `-a [<NAME>]` | `--adapter [<NAME>]` | Start sniffing packets from the named network adapter.<br> If no name is provided, the default adapter is used. |
+| `-a [<NAME>]` | `--adapter [<NAME>]` | Immediately start sniffing packets from the named network adapter.<br> If no name is provided, the default adapter is used. |
 | `-l`          | `--logs`             | Show the logs (stdout and stderr) of the most recent application run. <br> Only available on Windows.           |
 | `-r`          | `--restore-default`  | Restore the default settings of the application.                                                                |
 | `-h`          | `--help`             | Print command line usage.                                                                                       |
