@@ -5,4 +5,5 @@ _Contents_:
 * [Install on Windows](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Windows)
 * [Install on Linux](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-Linux)
 * [Install on macOS](https://github.com/GyulyVGC/sniffnet/wiki/Install-on-macOS)
+* [Alternative installation methods](https://github.com/GyulyVGC/sniffnet/wiki/Alternative-installation-methods)
 * [Build from source](https://github.com/GyulyVGC/sniffnet/wiki/Build-from-source)
