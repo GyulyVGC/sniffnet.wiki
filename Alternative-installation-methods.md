@@ -13,7 +13,7 @@ Pull the image from GitHub Container Registry:
 
 ```sh
 # Pull the latest version
-docker pull ghcr.io/gyulyvgc/sniffnet/sniffnet:latest
+docker pull ghcr.io/gyulyvgc/sniffnet:latest
 ```
 
 To run Sniffnet in a Docker container, you need to grant the appropriate network permissions and configure display access.
