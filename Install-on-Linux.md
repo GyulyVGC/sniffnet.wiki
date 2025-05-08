@@ -18,6 +18,11 @@ You can easily do that by following the next steps:
 > ```sh
 > sudo setcap cap_net_raw,cap_net_admin=eip <your/Sniffnet/executable/path>
 > ```
+>
+> Alternatively, you can run the app with sudo privileges:
+> ```sh
+> sudo -E sniffnet
+> ```
 
 
  
