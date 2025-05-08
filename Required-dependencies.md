@@ -48,7 +48,7 @@ sudo setcap cap_net_raw,cap_net_admin=eip <your/Sniffnet/executable/path>
   Alternatively, you can run the app with sudo privileges:
 
 ```sh
-sudo sniffnet
+sudo -E sniffnet
 ```
 
 </details>
