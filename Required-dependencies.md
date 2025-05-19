@@ -15,7 +15,7 @@ Depending on your operating system, you may need to install some dependencies to
 
 > **Note**
 >
-> If you just need to run the app, perform only the first step (second and third steps are required only for the build).
+> If you just need to run the app, perform only the first step (second and third steps are required only for development).
 
 </details>
 
@@ -37,7 +37,7 @@ Depending on your operating system, you may need to install some dependencies to
 
 > **Note**
 >
-> If you just need to run the app, the `-dev` / `-devel` part of the dependencies is not needed (it's required only for the build).
+> If you just need to run the app, the `-dev` / `-devel` part of the dependencies is not needed (it's required only for development).
 
   Note that if you are not running as root, you need to set capabilities to inspect a network adapter:
 
