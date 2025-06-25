@@ -23,14 +23,13 @@ Remember that for this filter to be valid, at least one of the IP versions must 
 
 ## Protocol
 
-This filter allows accepting or discarding traffic based on the **carried protocol** (available options are TCP, UDP and ICMP).
+This filter allows accepting or discarding traffic based on the **carried protocol** (available options are TCP, UDP, ICMP, and ARP).
 
 > [!NOTE]
 >
-> Protocols different from TCP, UDP, and ICMP are currently unsupported by Sniffnet and won't be monitored in any case. <br>
-> ICMP includes both ICMPv4 and ICMPv6.
+> Protocols different from TCP, UDP, ICMP, and ARP are currently unsupported by Sniffnet and won't be monitored in any case.
 
-By default, all the three protocols are set to be subject of analysis. <br>
+By default, all the four protocols are set to be subject of analysis. <br>
 To make a change, you have to press the button relative to the protocol you want to toggle. <br>
 Remember that for this filter to be valid, at least one of the available protocols must be selected; otherwise you won't be able to start monitoring traffic.
 
