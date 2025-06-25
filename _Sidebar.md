@@ -13,7 +13,7 @@
 * [Build from source](https://github.com/GyulyVGC/sniffnet/wiki/Build-from-source)
 
 ### Set up the analysis
-* [Network adapter selection](https://github.com/GyulyVGC/sniffnet/wiki/Network-adapter-selection)
+* [Data source selection](https://github.com/GyulyVGC/sniffnet/wiki/Data-source-selection)
 * [Filters configuration](https://github.com/GyulyVGC/sniffnet/wiki/Filters-configuration)
 * [PCAP file export](https://github.com/GyulyVGC/sniffnet/wiki/PCAP-file-export)
 
