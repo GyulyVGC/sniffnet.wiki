@@ -35,8 +35,9 @@ This page collects some of the most **common questions** about Sniffnet, divided
 
 <summary><i>Does Sniffnet support import and export of packet capture files?</i></summary>
 
+> Yes, it does! <br>
 > Since version 1.3.0, Sniffnet supports **exporting** PCAP files. <br>
-> Importing PCAP files is not supported yet, but it is a planned feature (see [#283](https://github.com/GyulyVGC/sniffnet/issues/283)).
+> And since version 1.4.0, it's also possible to **import** `.pcap`, `.pcapng` and `.cap` files. <br>
 
 </details>
 
@@ -59,6 +60,15 @@ This page collects some of the most **common questions** about Sniffnet, divided
 > Yes, since version 1.3.0 Sniffnet supports ICMP traffic. <br>
 > The specific types of ICMP messages exchanged by each network connection can be seen clicking 
 > on the respective entry of the table in the _Inspect_ tab.
+
+</details>
+
+
+<details>
+
+<summary><i>Does Sniffnet support ARP traffic?</i></summary>
+
+> Yes, since version 1.4.0 Sniffnet supports ARP traffic. <br>
 
 </details>
 
