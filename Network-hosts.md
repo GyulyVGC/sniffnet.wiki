@@ -1,4 +1,4 @@
-The bottom portion of the _Overview_ page features interesting details about the **network hosts** your machine is exchanging data with.
+The bottom left portion of the _Overview_ page features interesting details about the **network hosts** your machine is exchanging data with.
 
 <div align="center">
 <img alt="" width="80%" src="img/clip_hosts.png">

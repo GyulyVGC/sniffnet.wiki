@@ -8,8 +8,8 @@ The first option we focus on is the **selection of the data source**, visible in
 </div>
 
 Sniffnet supports two alternative sources to capture traffic data from:
-1. **network adapters**
-2. **PCAP files**
+1. [network adapters](#Network-adapters)
+2. [PCAP files](#PCAP-files)
 
 Let's examine them one by one.
 
