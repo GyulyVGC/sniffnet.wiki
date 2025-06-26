@@ -1,26 +1,26 @@
 After having configured the options discussed in the previous section, everything is now ready to **start monitoring your Internet traffic** 🕵️‍♂️ 
 
-As soon as your machine exchanges any network data, you'll be able to see several real-time statistics in the _Overview_ page of the app. <br>
+As soon as your machine exchanges any network data, you'll be able to see real-time statistics in the _Overview_ page of the app. <br>
 As the name suggests, this page provides a high-level overview of your traffic in the form of an **insightful dashboard of your Internet activity**.
 
 <div align="center">
 <img alt="" width="80%" src="img/overview_page.png">
 </div>
 
-The most prominent section of the page is a **live chart** depicting the **traffic rate** relative to the latest 30 seconds of analysis:
+The top-right section of the page features a **live chart** depicting the **traffic rate** relative to the latest 30 seconds of analysis:
 
 - the upper part of the chart represents **incoming** data intensity, or in other words, the amount of data your machine is _receiving from_ the network every second
 - in a similar way, the bottom part of the chart reports **outgoing** data intensity, that is the traffic your machine is _sending to_ other hosts
 
-The chart is updated once per second to always display the most recent activity, reporting on the horizontal axis the number of seconds elapsed since the start of the monitoring session.
+The chart is updated once per second to always display the most recent activity, reporting on the horizontal axis the time elapsed since the start of the monitoring session.
 
-Moving away from the chart, we notice that the **top left portion of the page** includes a section providing other useful information — let's examine it a little deeper.
+Moving away from the chart, we notice that the **top-left portion of the page** includes a section providing other useful information — let's examine it a little deeper.
 
 <div align="center">
 <img alt="" width="40%" src="img/info_col.png">
 </div>
 
-Starting from the top left, we can find details about the **network adapter** monitored: this is the same device previously selected for inspection in the initial page of the application. <br>
+Starting from the top-left, we can find details about the **network adapter** monitored: this is the same device previously selected for inspection in the initial page of the application. <br>
 In addition to the name of the device, it's reported its **link type**, that defines the kind of link-layer protocol used by the adapter.<br>
 
 > [!NOTE]
@@ -32,11 +32,11 @@ In addition to the name of the device, it's reported its **link type**, that def
 This section also features two handy buttons that enable to quickly **change the unit of data displayed** in the whole _Overview_ page. <br>
 By default, the gathered data is represented in **bytes**, but if you prefer you can switch the unit of representation to network **packets**.
 
-Finally, in this portion of the page are reported some other general attributes about the ongoing analysis:
-- **active filters**: indicate whether filters were previously configured for this capture; if affirmative, an `ℹ️` icon will be present and hovering over it will show more details about the filter value
-- **filtered bytes**: the total number of bytes filtered according to the specified filters
-- **filtered packets**: the total number of network packets filtered according to the specified filters
-- **dropped packets**: number of packets lost because they weren't processed fast enough — such a value should be as low as possible
+Finally, in this portion of the page you can find a **donut chart** reporting **cumulative statistics** for the ongoing analysis:
+- **incoming**: the total amount of data received by your machine
+- **outgoing**: the total amount of data sent by your machine
+- **dropped**: data lost because not processed fast enough — such a value should be as low as possible
+- **excluded**: in case you set some filters, it corresponds to the amount of filtered-out data
 
 ***
 
