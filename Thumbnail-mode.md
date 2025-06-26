@@ -12,7 +12,7 @@ _Thumbnail mode_ is a **compact view** of the app that can be moved to any corne
 <img alt="" width="80%" src="img/thumbnail.png">
 </div>
 
-The thumbnail includes a **live chart** of the traffic rate, similar to the one present in the _Overview_ page,
+The thumbnail includes **live charts** about the total exchanged data and the traffic rate, similar to the ones present in the _Overview_ page,
 and some of the most recently observed **network hosts** and **services**. <br>
 You'll continue **receiving notifications** even in thumbnail mode, and a badge will appear to signal the number of unread notifications.
 
