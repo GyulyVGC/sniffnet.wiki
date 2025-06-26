@@ -7,12 +7,11 @@ You can set up notifications from the _Notifications_ tab of the application's s
 
 By default, all notifications are disabled. <br>
 You can decide to enable notifications for the following events:
-- **packet threshold exceeded**
-- **byte threshold exceeded**
-- **new data received from a favorite host**
+- **data threshold exceeded**
+- **new data exchanged from favorites**
 
 For each of these events, you can choose an **alert sound** to play when a notification is received
-and, in case of the first two events, you can specify a **custom threshold value** to trigger the notification.
+and, in case of data threshold exceeded notifications, you can specify a **custom threshold value** (expressed as number of bytes or packets) to trigger the notification.
 
 > [!NOTE]
 > 
