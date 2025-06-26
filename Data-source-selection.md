@@ -55,3 +55,8 @@ In the bottom-left portion of the page, you can find a button to import such kin
 </div>
 
 Clicking on it will open a selection dialog, allowing you to choose a PCAP file from your local filesystem.
+
+> [!NOTE]
+>
+> The following sections of the Wiki will focus on the usage of Sniffnet with network adapters as data source, since it's the most common way to use the app. <br>
+> However, the same concepts are applicable to PCAP files as well, with the only difference that instead of referring to real-time network data, it would be about previously captured traffic that was saved in a file.
