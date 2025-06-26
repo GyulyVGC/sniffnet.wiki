@@ -57,6 +57,7 @@ By clicking on each of the table rows, you can obtain more details about the spe
 - **fully qualified domain name** of the remote host 
 - **ASN identifier** of the remote host
 - **ICMP message types**, in case of ICMP connections
+- **ARP message types**, in case of ARP connections
 
 <div align="center">
 <img alt="" width="80%" src="img/connection_details_page.png">
