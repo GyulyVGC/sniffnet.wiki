@@ -9,13 +9,12 @@ Depending on your operating system, you may need to install some dependencies to
 
   - Install [Npcap](https://npcap.com/#download), making sure to check the box `Install Npcap in WinPcap API-compatible Mode` during the installation.
 
+  If you are a user of the app, that's all you need to do! <br>
+  If you are a developer and you want to build the project, you also need to:
+
   - Download the [Npcap SDK](https://npcap.com/#download).
 
   - Add the SDK's ```/Lib/x64``` (or ```/Lib```) folder to your ```LIB``` environment variable.
-
-> **Note**
->
-> If you just need to run the app, perform only the first step (second and third steps are required only for development).
 
 </details>
 
