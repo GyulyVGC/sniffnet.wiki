@@ -117,6 +117,19 @@ brew install sniffnet
 
 <details>
 
+  <summary>Scoop</summary>
+
+  You can install Sniffnet from [Scoop](https://scoop.sh) with:
+
+  ```sh
+scoop bucket add extras
+scoop install extras/sniffnet
+```
+
+</details>
+
+<details>
+
   <summary>Nixpkgs</summary>
 
   You can install [Sniffnet Nix package](https://search.nixos.org/packages?channel=23.05&show=sniffnet&from=0&size=50&sort=relevance&type=packages&query=sniffnet) adding the following Nix code to your NixOS Configuration, usually located in `/etc/nixos/configuration.nix`:
