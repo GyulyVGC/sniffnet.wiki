@@ -1,73 +1,18 @@
-By default, all the traffic will be monitored by the application, but you may be interested in setting some **constraints** to limit the inspection to a particular kind of traffic. <br>
-For this reason, you can optionally **apply filters** on the data analysed and displayed by Sniffnet: this is done in the top-right section of the application initial page.
+By default, all the traffic will be monitored by the application. <br>
+However, you can set **filters** to explicitly limit the analysis to the kind of traffic you're most interested in.
+
+Filters are set in the application initial page.
 
 <div align="center">
 <img alt="" width="80%" src="img/clip_filters.png">
 </div>
 
-You can selectively configure **different types of filter**:
-- [IP version](#ip-version)
-- [Protocol](#protocol)
-- [Address](#address)
-- [Port](#port)
+Filters are specified in a textual form; more precisely, they consist of a [Berkeley Packet Filter](https://en.wikipedia.org/wiki/Berkeley_Packet_Filter) (BPF) expression, which is a standardized, powerful, and flexible way to specify the traffic you want to monitor.
 
-In the following, we'll go through each of them.
-
-## IP version
-
-This filter allows users to choose whether to accept or discard traffic based on the **carried IP version** (IPv4 or IPv6).
-
-By default, both versions are set to be subject of analysis. <br>
-To make a change, you have to press the button relative to the IP version you want to toggle. <br>
-Remember that for this filter to be valid, at least one of the IP versions must be selected; otherwise you won't be able to start monitoring traffic.
-
-## Protocol
-
-This filter allows accepting or discarding traffic based on the **carried protocol** (available options are TCP, UDP, ICMP, and ARP).
-
-> [!NOTE]
->
-> Protocols different from TCP, UDP, ICMP, and ARP are currently unsupported by Sniffnet and won't be monitored in any case.
-
-By default, all the four protocols are set to be subject of analysis. <br>
-To make a change, you have to press the button relative to the protocol you want to toggle. <br>
-Remember that for this filter to be valid, at least one of the available protocols must be selected; otherwise you won't be able to start monitoring traffic.
-
-## Address
-
-This filter enables to accept only the Internet traffic whose **source or destination IP address** is equal to the value specified.
-
-The filter is changed by typing a new value in the text input box, which can accept a single IPv4/IPv6 address or a **list of comma-separated values**.
-
-What makes this filter even more powerful is that each of the values in the list can be not only a specific address but also a **range**. <br>
-A range is defined as its lower and upper bounds separated by a _dash_ character (`-`).
-
-For **example**, the following picture reports a filter accepting only network packets that have source or destination address in the range `192.168.1.x` or equal to `8.8.8.8`.
+The picture below, for instance, shows a filter program to only accept traffic that is either TCP or UDP, and has a source IP address in the `192.168.1.0/24` subnet.
 
 <div align="center">
-<img alt="" src="img/filter_address.png">
+<img alt="" src="img/filter_bpf.png">
 </div>
 
-The value you input is **validated in real-time**, so that you immediately know whether the specified filter is valid or not. <br>
-In case of invalid filter definitions, the border of the text input will become red, and you won't be able to start monitoring traffic.
-
-<div align="center">
-<img alt="" src="img/filter_address_wrong.png">
-</div>
-
-By default, all the IPv4 and all the IPv6 addresses are set to be subject of analysis.
-
-## Port
-
-This filter enables to accept only the Internet traffic whose **source or destination transport port** is equal to the value specified.
-
-The filter is changed by typing a new value in the text input box, which can accept a single port number or a **list of comma-separated values**. <br>
-Similarly to the address filter, also the port filter is highly customisable and supports ranges of values as explained above. <br>
-
-For **example**, the following picture reports a filter accepting only network packets that have source or destination port in the range `0-1024` or equal to `19220` or `62078`.
-
-<div align="center">
-<img alt="" src="img/filter_port.png">
-</div>
-
-The value you input is real-time validated, and by default, all the ports are set to be subject of analysis.
+Sniffnet accepts all the BPF expressions supported by the standard: for more information about how to write them, you can refer to [online documentation](https://www.ibm.com/docs/en/qsip/7.4?topic=queries-berkeley-packet-filters).
