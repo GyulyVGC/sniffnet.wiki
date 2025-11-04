@@ -1,0 +1,61 @@
+Sniffnet allows you to be warned about specific network events in the form of [in-app notifications](https://github.com/GyulyVGC/sniffnet/wiki/Notifications). <br>
+While this is useful to get alerts on the monitored machine, sometimes you may want to be **notified remotely**.
+
+This is the case, for instance, when you are away from your computer and want to be informed about its network activity. <br>
+Or maybe you're running Sniffnet on a server and want to receive notifications on your main workstation. <br>
+Or even you're a network administrator in need to be alerted about events happening on multiple machines.
+
+To address these and other possible scenarios, you can set up remote notifications from the _Notifications_ tab of the application's settings. <br>
+
+<div align="center">
+<img alt="" width="70%" src="img/remote_notifications.png">
+</div>
+
+All you need is to provide an **endpoint URL** where notifications will be sent via HTTP POST webhook. <br>
+In the example above notifications are configured to be sent to a [SIGNL4](https://signl4.com/) URL, and will appear as alerts on the mobile device associated with that account.
+
+<div align="center">
+<img alt="" width="30%" src="img/signl4.png">
+</div>
+
+SIGNL4 is an example of service to receive remote notifications,
+but you can use any solution that supports receiving webhooks such as
+[IFTTT](https://ifttt.com/maker_webhooks/), [Svix](https://svix.com/), or [Webhook.site](https://webhook.site/). <br>
+You can even set up your own server to handle Sniffnet notifications in a custom way. 
+
+The kinds of events you want to be notified about are chosen by enabling the corresponding toggles,
+as described in the [_Notifications_](https://github.com/GyulyVGC/sniffnet/wiki/Notifications) Wiki page.
+
+Notifications are sent as JSON payloads in the body of the POST request,
+containing all the relevant information about the event. <br>
+The structure of the JSON object varies depending on the type of notification,
+and is reported in the following.
+
+- **Data threshold exceeded**:
+```json
+{
+  "info": "Bytes threshold exceeded",
+  "timestamp": "2025/10/23 11:34:42",
+  "threshold": "800 KB",
+  "data": "17 MB"
+}
+```
+
+- **New data exchanged from favorites**:
+```json
+{
+  "info": "New data exchanged from favorites",
+  "timestamp": "2025/10/23 11:34:42",
+  "favorite": {
+    "country": "US",
+    "domain": "github.com",
+    "asn": "GitHub, Inc."
+  },
+  "data": "560 B"
+}
+```
+
+<hr>
+
+If you want to stop receiving remote notifications, simply disable the _Remote notifications_ toggle in the settings. <br>
+Sniffnet will remember the custom endpoint you provided, so that you can easily re-enable remote notifications later without having to type the URL again.
