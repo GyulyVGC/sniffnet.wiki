@@ -20,11 +20,12 @@ The currently **available hotkeys** are reported in the following table.
 | Interrupt the ongoing analysis                          | <kbd>ctrl</kbd>+<kbd>backspace</kbd>                                            |
 | Clear all notifications                                 | <kbd>ctrl</kbd>+<kbd>D</kbd>                                                    |
 | Toggle thumbnail mode                                   | <kbd>ctrl</kbd>+<kbd>T</kbd>                                                    |
+| Pause and resume packet capture                         | <kbd>ctrl</kbd>+<kbd>space</kbd>                                                |
 | Start the analysis and confirm modal actions            | <kbd>enter</kbd>                                                                |
 | Close settings and modal popups                         | <kbd>esc</kbd>                                                                  |
 | Switch from a tab to the next (or previous) one         | <kbd>tab</kbd> (or <kbd>shift</kbd>+<kbd>tab</kbd>)                             |
 | Switch inspect table page to the next (or previous) one | <kbd>ctrl</kbd>+<kbd>rightArrow</kbd> (or <kbd>ctrl</kbd>+<kbd>leftArrow</kbd>) |
-| Increase (or decrease) zoom level | <kbd>ctrl</kbd>+<kbd>+</kbd> (or <kbd>ctrl</kbd>+<kbd>-</kbd>) |
+| Increase (or decrease) zoom level                       | <kbd>ctrl</kbd>+<kbd>+</kbd> (or <kbd>ctrl</kbd>+<kbd>-</kbd>)                  |
 
 </div>
 
