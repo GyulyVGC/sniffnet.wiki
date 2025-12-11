@@ -14,7 +14,7 @@ This page collects some of the most **common questions** about Sniffnet, divided
 > designed to be straightforward to use for both beginners and professionals. <br>
 > In terms of number of functionalities, **Wireshark is much richer**, being it developed by a large team of developers for more than 20 years. <br>
 > New features are constantly being added to Sniffnet, although its main focus will remain
-> on the **ease of use**: it includes the **key features** necessary to keep track of your traffic without introducing the complexity that characterises Wireshark and other network monitoring tools.
+> on the **ease of use**: it includes the **key features** necessary to keep track of your traffic without introducing the complexity that characterises Wireshark and other network monitoring tools. <br>
 > In any case, Sniffnet can effectively be used in alternative to other tools, or in a complementary and supporting fashion, depending on the specific use case.
 
 </details>
