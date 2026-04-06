@@ -21,23 +21,22 @@ Moving away from the chart, we notice that the **top-left portion of the page** 
 </div>
 
 Starting from the top-left, we can find details about the **network adapter** monitored: this is the same device previously selected for inspection in the initial page of the application. <br>
-In addition to the name of the device, it's reported its **link type**, that defines the kind of link-layer protocol used by the adapter.<br>
+Hovering on the info icon next to the name of the adapter, you can see a tooltip with more details about the device, such as its active IP addresses and link type. <br>
 
 > [!NOTE]
 >
 > As of today, the most common link type is **Ethernet**, a technology widely adopted both by local and wide area networks. <br>
-> In addition to Ethernet, Sniffnet supports monitoring network adapters based on **raw IPv4**, **raw IPv6**, and **Null/Loopback**. <br>
+> In addition to Ethernet, Sniffnet supports monitoring network adapters based on **raw IPv4**, **raw IPv6**, **Null/Loopback**, and **Linux SLL**. <br>
 > Other link types are currently unsupported, but this shouldn't be a problem for the vast majority of use cases.
 
-This section also features two handy buttons that enable to quickly **change the unit of data displayed** in the whole _Overview_ page. <br>
-By default, the gathered data is represented in **bytes**, but if you prefer you can switch the unit of representation to network **packets**.
+This section also reports the filters configured for the capture and includes handy buttons that enable to quickly **change the unit of data displayed** in the whole _Overview_ page. <br>
+By default, the gathered data is represented in **bytes**, but if you prefer you can switch the unit of representation to **bits** or **packets**.
 
 Finally, in this portion of the page you can find a **donut chart** reporting **cumulative statistics** for the ongoing analysis:
 - **incoming**: the total amount of data received by your machine
 - **outgoing**: the total amount of data sent by your machine
 - **dropped**: data lost because not processed fast enough — such a value should be as low as possible
-- **excluded**: in case you set some filters, it corresponds to the amount of filtered-out data
 
 ***
 
-The bottom section of the _Overview_ page includes further insights about [network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts) and [services](https://github.com/GyulyVGC/sniffnet/wiki/Services), which will be discussed in the next dedicated sections.
+The bottom section of the _Overview_ page includes further insights about items discussed in the next dedicated sections: [network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts), [services](https://github.com/GyulyVGC/sniffnet/wiki/Services), and [programs](https://github.com/GyulyVGC/sniffnet/wiki/Programs).
