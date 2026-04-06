@@ -57,7 +57,7 @@ In the event a rDNS fails, the IP address itself will be used as domain name for
 
 An **Autonomous System** (AS) is an **administrative entity** that has control over a very large network or group of networks characterised by a common routing policy. 
 
-Typically Autonomous System Names (ASN) are written all caps, and they are retrieved by Sniffnet via MMDB lookups, in a similar way to what was already discussed for geographical locations.
+Autonomous System Names (ASNs) are retrieved by Sniffnet via MMDB lookups, in a similar way to what was already discussed for geographical locations.
 
 ***
 
@@ -73,5 +73,6 @@ Now that you have a more solid background about what a network host is, you shou
 
 > [!TIP]
 >
-> You can also tag as **favourites** the hosts you are most interested in: you can do it by clicking on the _star_ icon (`⭐`) of the corresponding entry. <br>
-> The reasons why marking a host as favourite can be useful will be discussed later in the [Traffic inspection](https://github.com/GyulyVGC/sniffnet/wiki/Traffic-inspection) and [Notifications](https://github.com/GyulyVGC/sniffnet/wiki/Notifications) sections. 
+> You can also tag as **favorites** the hosts you are most interested in: you can do it by clicking on the _star_ icon (`⭐`) of the corresponding entry. <br>
+> By clicking on the _funnel_ icon in the header of this section, you can filter hosts to show only the ones you marked as favorites.
+ 
