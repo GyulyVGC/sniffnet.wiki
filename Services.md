@@ -1,4 +1,4 @@
-The last portion of _Overview_ page we still have to discuss features a list of **network services**.
+It's now time to dig into **network services**, visible in the bottom-middle portion of the _Overview_ page.
 
 <div align="center">
 <img alt="" width="80%" src="img/clip_services.png">
@@ -31,6 +31,13 @@ In the following are reported **some examples** of the most common services with
 > Having a look at the services involved will immediately give you a better idea about the **nature of your Internet traffic**.
 >
 > By default, services are sorted according to **most recent** timestamp they were last seen, but you can decide to change their order by clicking on the _double arrows_ icon; in this way, you can set the services to be ordered according to **most or least amount of data exchanged**.
+
+> [!TIP]
+>
+> You can also tag as **favorites** the services you are most interested in: you can do it by clicking on the _star_ icon (`⭐`) of the corresponding entry. <br>
+> By clicking instead on the _funnel_ icon in the header of this section, you can filter services to show only the ones you marked as favorites.
+
+***
 
 Network services are inferred from the transport protocol and port number,
 following the convention maintained by [IANA](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml).
