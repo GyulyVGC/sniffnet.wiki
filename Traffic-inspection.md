@@ -22,18 +22,16 @@ These fields are better known as the **5-tuple** of a connection, and they uniqu
 Keeping this in mind, we can now examine the features of the _Inspect_ page.
 
 The upper portion of the page includes a set of **filters** to limit the connections displayed in the table below,
-based on the attributes of the **remote network host** involved in the communication.
+based on their blacklist or favorite status, and the attributes of the remote network host or local program involved in the communication.
 
 <div align="center">
-<img alt="" width="60%" src="img/filter_by_host.png">
+<img alt="" width="70%" src="img/filter_by_host.png">
 </div>
-
-You should be familiar with the fields of this section, as they were previously discussed in the [Network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts) Wiki page.
 
 > [!TIP]
 > 
-> You can decide to populate these filters manually, but you can quickly do that also by clicking on the host you are interested in from the _Overview_ page. <br>
-> This way, the filters will be automatically filled with the details of the selected host.
+> You can decide to populate these filters manually, but you can quickly do that also by clicking on the host or program you are interested in from the _Overview_ page. <br>
+> This way, filters will be automatically filled with the details of the selected item.
 
 The **table** right below shows a list of all the network connections observed during the monitoring session.
 
@@ -43,12 +41,13 @@ The **table** right below shows a list of all the network connections observed d
 
 The table header not only includes the respective column names, but also provides:
 - **filtering capabilities** for each column of interest
-- **sorting functionalities** concerning the number of bytes and packets exchanged by each connection
+- **sorting functionalities** concerning the amount of data exchanged by each connection
 
 > [!TIP]
 > 
-> All the available filters search for **partial matches** of the inserted values. <br>
-> In case you want to only filter exact matches, you can prepend an _equal_ character (`=`) to the search string.
+> All the available filters search for **partial matches** of the inserted values by default. <br>
+> In case you want to only filter **exact matches**, you can prepend an _equal_ character (`=`) to the search string. <br>
+> You can also **exclude** partial matches and exact matches by prepending `!` and `!=` characters, respectively.
 
 By clicking on each of the table rows, you can obtain more details about the specific connection. <br>
 **Additional information** is displayed in a **modal popup**, and includes:
