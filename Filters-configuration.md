@@ -15,4 +15,4 @@ The picture below, for instance, shows a filter program to only accept traffic t
 <img alt="" src="img/filter_bpf.png">
 </div>
 
-Sniffnet accepts all the BPF expressions supported by the standard: for more information about how to write them, you can refer to [online documentation](https://www.ibm.com/docs/en/qsip/7.4?topic=queries-berkeley-packet-filters).
+Sniffnet accepts all the BPF expressions supported by the standard: for more information about how to write them, you can refer to [online documentation](https://www.ibm.com/docs/en/qsip/7.5?topic=queries-berkeley-packet-filters).
