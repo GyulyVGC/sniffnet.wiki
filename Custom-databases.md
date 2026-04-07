@@ -9,7 +9,7 @@ in the [_Network hosts_](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts
 
 The databases embedded in the application are the **free version** of the [MaxMind](https://www.maxmind.com) _GeoLite2_ databases,
 but you can also use **your own MMDB files** in Sniffnet. <br>
-This could be useful in different scenarios:
+This can be useful in different scenarios:
 
 - you own the **commercial version** of such databases, which is overall more accurate
 - you want to **frequently update** the databases without waiting for a new version of Sniffnet
@@ -18,7 +18,7 @@ This could be useful in different scenarios:
 > [!TIP]
 > 
 > A really valuable provider of MMDB files is [**IPinfo**](https://ipinfo.io),
-> that offers daily updated datasets characterized by unmatched levels of accuracy and reliability.
+> which offers daily updated datasets characterized by unmatched levels of accuracy and reliability.
 > 
 > The reason why Sniffnet doesn't natively use IPinfo is that their databases are bigger in size,
 > but I definitely recommend using them if you're looking for **top-quality data**.
