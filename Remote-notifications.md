@@ -41,7 +41,7 @@ and is reported in the following.
 }
 ```
 
-- **New data exchanged from favorites**:
+- **New data exchanged from favorites (network host)**:
 ```json
 {
   "info": "New data exchanged from favorites",
@@ -50,6 +50,45 @@ and is reported in the following.
     "country": "US",
     "domain": "github.com",
     "asn": "GitHub, Inc."
+  },
+  "data": "560 B"
+}
+```
+
+- **New data exchanged from favorites (service)**:
+```json
+{
+  "info": "New data exchanged from favorites",
+  "timestamp": "2025/10/23 11:34:42",
+  "favorite": {
+    "service": "https"
+  },
+  "data": "560 B"
+}
+```
+
+- **New data exchanged from favorites (program)**:
+```json
+{
+  "info": "New data exchanged from favorites",
+  "timestamp": "2025/10/23 11:34:42",
+  "favorite": {
+    "program": "example.exe"
+  },
+  "data": "560 B"
+}
+```
+
+- **New data exchanged from a blacklisted IP**:
+```json
+{
+  "info": "New data exchanged from a blacklisted IP",
+  "timestamp": "2025/10/23 11:34:42",
+  "ip": "8.8.8.8",
+  "host": {
+    "country": "US",
+    "domain": "dns.google",
+    "asn": "Google LLC"
   },
   "data": "560 B"
 }
