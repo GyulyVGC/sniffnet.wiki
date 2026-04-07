@@ -89,7 +89,8 @@ This page collects some of the most **common questions** about Sniffnet, divided
 
 <summary><i>Can I use Sniffnet to see which applications/processes are generating network traffic?</i></summary>
 
-> Process identification is not supported yet, but it's a planned feature (see [#170](https://github.com/GyulyVGC/sniffnet/issues/170)).
+> Yes! Process identification was finally introduced in version 1.5. <br>
+> You can see process names and icons in the bottom-right portion of the _Overview_ page.
 
 </details>
 
@@ -108,7 +109,18 @@ This page collects some of the most **common questions** about Sniffnet, divided
 
 <summary><i>Can Sniffnet be used to monitor a remote host?</i></summary>
 
-> No, it can't. Sniffnet is designed to monitor the network traffic of the machine it is running on.
+> No, it can't. Sniffnet is designed to monitor the network traffic of the machine it is running on. <br>
+> However, this is a planned feature for the upcoming future (see [#303](https://github.com/GyulyVGC/sniffnet/issues/303)).
+
+</details>
+
+
+<details>
+
+<summary><i>Can I import a custom IP blacklist in Sniffnet?</i></summary>
+
+> Yes, you can select a custom IP blacklist file from Sniffnet's settings (_General_ tab). <br>
+> The file must contain a single IP address per line.
 
 </details>
 
