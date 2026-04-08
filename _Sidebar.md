@@ -21,14 +21,16 @@
 * [Traffic overview](https://github.com/GyulyVGC/sniffnet/wiki/Traffic-overview)
 * [Network hosts](https://github.com/GyulyVGC/sniffnet/wiki/Network-hosts)
 * [Services](https://github.com/GyulyVGC/sniffnet/wiki/Services)
+* [Programs](https://github.com/GyulyVGC/sniffnet/wiki/Programs)
 * [Traffic inspection](https://github.com/GyulyVGC/sniffnet/wiki/Traffic-inspection)
 * [Notifications](https://github.com/GyulyVGC/sniffnet/wiki/Notifications)
 * [Thumbnail mode](https://github.com/GyulyVGC/sniffnet/wiki/Thumbnail-mode)
 
 ### Advanced features
+* [Remote notifications](https://github.com/GyulyVGC/sniffnet/wiki/Remote-notifications)
 * [Custom themes](https://github.com/GyulyVGC/sniffnet/wiki/Custom-themes)
 * [Custom databases](https://github.com/GyulyVGC/sniffnet/wiki/Custom-databases)
-* [Remote notifications](https://github.com/GyulyVGC/sniffnet/wiki/Remote-notifications)
+* [IP blacklists](https://github.com/GyulyVGC/sniffnet/wiki/IP-blacklists)
 * [Keyboard shortcuts](https://github.com/GyulyVGC/sniffnet/wiki/Keyboard-shortcuts)
 * [Command line arguments](https://github.com/GyulyVGC/sniffnet/wiki/Command-line-arguments)
 
