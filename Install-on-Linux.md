@@ -19,7 +19,7 @@ You can easily do that by following the next steps:
 > sudo setcap cap_net_raw,cap_net_admin=eip <your/Sniffnet/executable/path>
 > ```
 >
-> Alternatively, you can run the app with sudo privileges:
+> Alternatively, you can run the app with sudo privileges (required if you have installed the AppImage):
 > ```sh
 > sudo -E sniffnet
 > ```
