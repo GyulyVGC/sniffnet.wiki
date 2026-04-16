@@ -44,7 +44,7 @@ Depending on your operating system, you may need to install some dependencies to
 sudo setcap cap_net_raw,cap_net_admin=eip <your/Sniffnet/executable/path>
 ```
 
-  Alternatively, you can run the app with sudo privileges:
+  Alternatively, you can run the app with sudo privileges (required also if you want to run the AppImage):
 
 ```sh
 sudo -E sniffnet
