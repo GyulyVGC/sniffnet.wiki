@@ -10,8 +10,8 @@ Sniffnet supports importing custom IP blacklists from the settings _General_ tab
 </div>
 
 The app supports blocklists in any file format,
-as long as the file contains a single IPv4 or IPv6 address per line. <br>
-Sniffnet will ignore any lines that do not contain valid IP addresses, such as comments or blank lines.
+as long as the file contains one IP address or CIDR range per line. <br>
+Sniffnet will ignore any lines that do not start with a valid IP address or CIDR range.
 
 You are free to create your own blocklist, but it's advisable to use reputable sources that regularly update their lists based on the latest threat intelligence. <br>
 Some open-source IP blacklists are available at the following links:
