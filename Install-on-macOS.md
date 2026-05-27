@@ -2,7 +2,7 @@
 
 You can easily do that by following the next steps:
 
-1. download a macOS-compatible version of the application, available from the [official website](https://sniffnet.net/download/) or [GitHub releases](https://github.com/GyulyVGC/sniffnet/releases)
+1. download a macOS-compatible version of the application, available from the [official website](https://sniffnet.app/download/) or [GitHub releases](https://github.com/GyulyVGC/sniffnet/releases)
 
 2. open the downloaded file, and drag Sniffnet icon into the `Applications` folder
 <p align="center"><img alt="" width="80%" src="img/macos_1.png"/></p>

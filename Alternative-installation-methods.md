@@ -1,4 +1,4 @@
-The recommended way to install Sniffnet is via the [official download page](https://sniffnet.net/download/), which provides packages featuring the latest version directly from [GitHub releases](https://github.com/GyulyVGC/sniffnet/releases).
+The recommended way to install Sniffnet is via the [official download page](https://sniffnet.app/download/), which provides packages featuring the latest version directly from [GitHub releases](https://github.com/GyulyVGC/sniffnet/releases).
 
 However, depending on your operating system and configuration, you can also take advantage of one of the following methods to install the application.
 

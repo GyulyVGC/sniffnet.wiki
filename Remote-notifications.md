@@ -103,4 +103,4 @@ Sniffnet will remember the custom endpoint you provided, so that you can easily 
 <hr>
 
 > [!TIP]
-> To learn more about this feature you can also read the blog post [_Sniffnet webhook notifications to monitor remote network activity_](https://sniffnet.net/news/remote-notifications/).
+> To learn more about this feature you can also read the blog post [_Sniffnet webhook notifications to monitor remote network activity_](https://sniffnet.app/news/remote-notifications/).

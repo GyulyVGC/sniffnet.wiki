@@ -2,7 +2,7 @@
 
 You can easily do that by following the next steps:
 
-1. download a Windows-compatible version of the application, available from the [official website](https://sniffnet.net/download/) or [GitHub releases](https://github.com/GyulyVGC/sniffnet/releases)
+1. download a Windows-compatible version of the application, available from the [official website](https://sniffnet.app/download/) or [GitHub releases](https://github.com/GyulyVGC/sniffnet/releases)
 
 2. open the downloaded file, allowing its execution by selecting `Keep anyway`
 <p align="center"><img alt="" src="https://github.com/GyulyVGC/sniffnet/assets/100347457/0710f8b6-6ee1-4ec2-9a5f-6c80425fcde6"/></p>
