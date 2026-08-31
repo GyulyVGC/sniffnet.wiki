@@ -182,6 +182,16 @@ This page collects some of the most **common questions** about Sniffnet, divided
 
 <details>
 
+<summary><I>Windows error: libpcap returned invalid UTF-8</i></summary>
+
+> This error can be solved by checking the box `Beta : use unicode utf8 format` in Windows regional options:
+> ![image](https://user-images.githubusercontent.com/114009421/217346846-b159ecd2-c5e1-4f6c-b0d0-da0fa9524969.png)
+
+</details>
+
+
+<details>
+
 <summary><i>Country flags are shown as black rectangles, how can I fix the problem?</i></summary>
 
 > This and other graphical issues can be fixed by setting the `ICED_BACKEND` environment variable to `tiny-skia`.
