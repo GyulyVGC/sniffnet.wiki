@@ -43,7 +43,7 @@ Network services are inferred from the transport protocol and port number,
 following the convention maintained by [IANA](https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml).
 
 Sniffnet's list of services is generated from [Nmap's service collection](https://nmap.org/book/nmap-services.html)
-and is available in the file [`services.txt`](https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/services.txt).
+and is available in the file [`services.txt`](https://raw.githubusercontent.com/GyulyVGC/sniffnet/main/resources/services/services.txt).
 
 > [!WARNING]
 >
